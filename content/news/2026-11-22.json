@@ -1,0 +1,126 @@
+[
+  {
+    "id": "282ba9f253a3722a7c98a741241a8029dfe41b24",
+    "title": "UI SDK - AI 에이전트가 UI의 기본 동작을 조합해 컴포넌트를 만드는 라이브러리",
+    "url": "https://news.hada.io/topic?id=37600&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-22T00:30:02.000Z",
+    "summary": [
+      "UI SDK가 AI 에이전트가 UI 기본 동작을 조합해 컴포넌트를 만들게 한다.",
+      "팝업·선택·검색 등 50개 이상의 동작으로 자동완성·콤보박스·사용자 선택기를 만들 수 있다.",
+      "키보드 탐색과 포커스 관리, 접근성 테스트를 재사용하며 React·Vue·Svelte·Solid 등에서 쓸 수 있다."
+    ],
+    "whyItMatters": "직접 키보드 조작과 접근성을 구현하는 대신, 한 번 정의한 동작을 여러 UI 프레임워크에 재사용하게 된다.",
+    "tags": [
+      "AI/LLM",
+      "웹"
+    ]
+  },
+  {
+    "id": "f0085cd8654d62005cf069c80d2ebb177b7a3474",
+    "title": "Inkling-2-Mini in 5.4 GB Memory",
+    "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
+    "source": "hackernews",
+    "publishedAt": "2026-11-21T18:02:19.000Z",
+    "summary": [
+      "Inkling-2-Mini를 5.4GB 메모리에 담은 구성이 GitHub 저장소에 올라왔다.",
+      "양자화 컴파일러가 같은 파일 크기에서 Q4_K_M보다 KL을 12배 낮춘다.",
+      "다만 실제 속도와 지원 하드웨어, 비교에 쓴 모델 조건은 본문 발췌만으로 확인되지 않는다."
+    ],
+    "whyItMatters": "로컬 메모리가 5.4GB 안팎인 환경에서도 Inkling-2-Mini를 돌릴 후보가 생겼지만, 속도는 따로 확인해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "6ec7e83ef4a3ec879d127d3e9f8e8e2f9a6fc092",
+    "title": "PsyWorld: Profile-Conditioned World Modeling for Human Behavior Prediction",
+    "url": "https://arxiv.org/abs/2611.24999",
+    "source": "arxiv",
+    "publishedAt": "2026-11-21T05:00:00.000Z",
+    "summary": [
+      "PsyWorld가 심리 프로필과 환경-행동 전이를 함께 학습해 사람별 행동을 예측하는 월드 모델을 제안했다.",
+      "VEET에서 Top-1 정확도 0.904와 Macro KL 0.0033을 기록했고, 240·25·48명으로 분할했다.",
+      "참가자 분리 평가로 미관측 사람을 시험했지만, 인과 심리나 장기 상태 동역학을 입증한 결과는 아니다."
+    ],
+    "whyItMatters": "행동 예측 모델을 만드는 중이라면, 고정 프로필을 바로 행동에 매핑하는 대신 관측된 상태 전이를 학습 신호로 넣게 된다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "399f95a8769bdec7e8f0c24d6f77839fdc0cb6dc",
+    "title": "췌장암 치료 알약, ‘수십 년 만의 최대 돌파구’로 평가받음",
+    "url": "https://news.hada.io/topic?id=37598&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-21T21:31:35.000Z",
+    "summary": [
+      "경구 치료제 daraxonrasib이 전이성 췌장암 임상시험에서 성과를 냈다.",
+      "61명 중 약 8%는 CT에서 종양이 안 보였고, 약 90%는 줄거나 멈췄으며 60% 이상은 줄거나 사라졌다.",
+      "1년 생존율은 76.6%로, 항암화학요법의 40~45%보다 높았지만, 추적 중앙값 18개월이라 장기 효과는 아직 모른다."
+    ],
+    "whyItMatters": "전이성 췌장암 환자는 이 수치를 완치율로 받아들이지 말고 담당 의료진과 치료 선택지로 확인해야 한다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "18d9f9bc59b30c8a09cac823260f4f4782cd2398",
+    "title": "Lean verification of the Riemann Hypothesis",
+    "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-21T14:36:45.000Z",
+    "summary": [
+      "Levent Alpöge가 리만 가설 증명을 Lean 라이브러리로 내놓았고 커뮤니티가 검증했다.",
+      "코드는 1,700만 줄이며 Mathlib만 직접 의존하고, 여러 사람이 재컴파일해 같은 증명을 확인했다.",
+      "발췌문은 여러 검사기가 확인했다는 대목에서 끝나 세부 재현 절차는 확인되지 않는다."
+    ],
+    "whyItMatters": "Lean 프로젝트에서 이 증명을 재현하려면 1,700만 줄 라이브러리와 Mathlib 의존성을 함께 빌드해야 한다.",
+    "tags": [
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "b42a2d7b02434c882580c376828d804e4565de56",
+    "title": "Watch Where You Linearize: Predicting and Correcting Model-Merging Interference",
+    "url": "https://arxiv.org/abs/2611.25000",
+    "source": "arxiv",
+    "publishedAt": "2026-11-21T05:00:00.000Z",
+    "summary": [
+      "모델 병합 간섭을 병합 뒤가 아니라 수신 모델에서 예측하는 방법이 새 연구로 제안됐다.",
+      "수신 모델의 1차 방향미분은 근처 병합 오차를 절반으로 줄이지만, 전체 병합에는 경로상 두 번 평가가 필요하다.",
+      "사전학습 backbone을 쓰면 예측력이 약해졌고, LR-Merge는 라벨 없는 probe로 병합 계수를 최적화한다."
+    ],
+    "whyItMatters": "병합 계수를 탐색 중이라면, merged network를 매번 역전파하지 않고 라벨 없는 probe로 후보를 빠르게 고를 수 있다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "ba4fb0849bc81beace1d61e156e7bc3704bf230e",
+    "title": "FBI, 범죄정보 데이터베이스 해킹 의심 사건 조사 중인 것으로 알려져",
+    "url": "https://news.hada.io/topic?id=37597&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-21T20:37:21.000Z",
+    "summary": [
+      "FBI가 범죄정보 데이터베이스 NCIC의 해킹 의심 사건을 조사 중이라는 보도가 나왔다.",
+      "NCIC는 연방·지역 법 집행기관이 영장과 신원조회 정보를 공유하는 데 쓰인다.",
+      "FBI는 BBC의 논평 요청에 답하지 않았고, 침해 여부와 경위는 아직 확인되지 않았다."
+    ],
+    "whyItMatters": "법 집행기관용 데이터를 다루는 시스템을 운영한다면 침해 사실이 확인될 때까지 관련 계정과 접근 로그를 점검해야 한다.",
+    "tags": [
+      "보안"
+    ]
+  },
+  {
+    "id": "07a481fe6b0c85726f8c71233d0ad5b0a3f06dff",
+    "title": "Detonating a pile of lead azide",
+    "url": "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
+    "source": "hackernews",
+    "publishedAt": "2026-11-21T13:23:14.000Z",
+    "summary": [],
+    "whyItMatters": "",
+    "tags": []
+  }
+]
