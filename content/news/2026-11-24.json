@@ -1,0 +1,116 @@
+[
+  {
+    "id": "0286f2ea4e8e59cd3ec7cb433c9a4828d4c62a16",
+    "title": "Show GN: Synology Markdown Note - Synology Note Station용 Markdown 편집기",
+    "url": "https://news.hada.io/topic?id=37757&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-24T03:50:19.000Z",
+    "summary": [
+      "Synology Note Station 노트를 Markdown으로 다루는 Synology Markdown Note가 나왔다.",
+      "macOS 앱과 웹에서 원문·미리보기를 함께 보고 Mermaid·수식·백링크를 쓸 수 있다.",
+      "오프라인 편집 뒤 재연결하면 NAS와 동기화하고, synonote CLI로 파일을 올리고 내릴 수 있다."
+    ],
+    "whyItMatters": "Note Station 노트를 Markdown 중심으로 관리한다면 기존 노트를 옮기지 않고 macOS·웹·CLI 작업 흐름을 바꿀 수 있다.",
+    "tags": [
+      "웹",
+      "인프라"
+    ]
+  },
+  {
+    "id": "fd77f33bf07301c07e3cbef810d95f0967c63107",
+    "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
+    "url": "https://stalw.art/blog/microsoft-exchange-replacement/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-23T22:32:29.000Z",
+    "summary": [
+      "Stalwart가 Microsoft Exchange를 대체하는 드롭인 호환 제품이 됐다는 내용의 글이 올라왔다.",
+      "Stalwart Platform은 메일 서버와 협업 기능을 포함한 플랫폼으로 Exchange 대체재로 제시됐다.",
+      "발췌에는 실제 호환 범위와 이전 절차, 버전 조건이 없어 구체적인 방식은 확인되지 않는다."
+    ],
+    "whyItMatters": "Exchange를 운영 중이라면 Stalwart로 교체할 때 호환 범위와 마이그레이션 절차부터 확인해야 한다.",
+    "tags": [
+      "인프라"
+    ]
+  },
+  {
+    "id": "0535049ce22ffb014c84b6df29400096752ffdc9",
+    "title": "Bored.com: 심심할 때 둘러볼 재미있고 흥미로운 웹사이트 모음",
+    "url": "https://news.hada.io/topic?id=37755&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-24T03:32:41.000Z",
+    "summary": [
+      "Bored.com은 브라우저 게임과 인터랙티브 웹사이트를 주제별로 모아 둔 디렉터리다.",
+      "미니 게임부터 RPG·전략·퍼즐·방 탈출, AI 실험과 그림·음악·데이터 시각화 도구까지 묶었다.",
+      "사이트별 세부 기능과 이용 조건, 전체 목록은 발췌만으로 확인되지 않는다."
+    ],
+    "whyItMatters": "짧게 즐길 게임이나 브라우저 실험을 찾을 때 여러 사이트를 따로 검색하지 않고 한곳에서 고를 수 있다.",
+    "tags": [
+      "웹"
+    ]
+  },
+  {
+    "id": "7e689a2455fd0b6d8adc6c376008c029c9bfe23b",
+    "title": "VP ≠ VNP over Every Field",
+    "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
+    "source": "hackernews",
+    "publishedAt": "2026-11-23T22:09:10.000Z",
+    "summary": [
+      "Anthropic의 formal-math 저장소에 ‘VP ≠ VNP over Every Field’ 항목이 올라왔다.",
+      "자료는 저장소의 vp-vnp 디렉터리와 커밋된 논문 링크 형태로 연결돼 있다.",
+      "발췌에는 논문 제목과 링크만 있어 증명 방식과 세부 결과는 확인되지 않는다."
+    ],
+    "whyItMatters": "이 주제를 확인하려면 요약만 보지 말고 저장소의 vp-vnp 디렉터리와 원문을 직접 봐야 한다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "a76b10c1690cdae4a1b5f21c243244a1dd08e390",
+    "title": "Show GN: CRAMA FILE – 파일을 서버에 안 올리는 무료 PDF·이미지 도구 21종",
+    "url": "https://news.hada.io/topic?id=37753&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-24T02:56:43.000Z",
+    "summary": [
+      "CRAMA FILE이 브라우저 안에서 파일을 처리하는 무료 PDF·이미지 도구 21종을 만들었다.",
+      "PDF 합치기·분할·용량 줄이기와 JPG·HEIC 변환 등을 기기 안에서 끝내며, 가입과 워터마크도 없다.",
+      "페이지를 연 뒤 와이파이를 꺼도 작동하고, PDF 도구는 13종이며 횟수 제한과 결제도 없다."
+    ],
+    "whyItMatters": "회사 서류나 신분증 사본을 다룰 때 외부 변환 사이트에 파일을 올리는 흐름을 없앨 수 있다.",
+    "tags": [
+      "웹",
+      "보안"
+    ]
+  },
+  {
+    "id": "61a485f34ad8af1df394fefce5e073ebd1f918ce",
+    "title": "Bored.com: Fun, interesting and cool websites to explore when bored",
+    "url": "https://www.bored.com/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-23T21:01:16.000Z",
+    "summary": [
+      "Bored.com이 심심할 때 둘러볼 웹사이트를 주제별로 한곳에 모아 놓았다.",
+      "미니게임, AI 실험, 심리 테스트부터 지도·코딩·음악·가상 박물관까지 분류했다.",
+      "각 항목의 실제 작동 방식과 콘텐츠 품질, 안전성은 이 목록만으로 확인되지 않는다."
+    ],
+    "whyItMatters": "짧게 즐길 웹 실험이나 미니게임을 찾을 때 개별 검색 대신 Bored.com의 분류부터 훑으면 된다.",
+    "tags": [
+      "웹"
+    ]
+  },
+  {
+    "id": "c91ea1d425eb589b2aff781bf7a22c3a50e63f46",
+    "title": "GPUI가 독립 저장소를 갖게 됨",
+    "url": "https://news.hada.io/topic?id=37752&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-24T02:31:08.000Z",
+    "summary": [
+      "GPUI가 Zed 저장소에서 분리돼 zed-industries/gpui라는 독립 저장소를 갖게 됐다.",
+      "README에는 “몇 주 후에 만나요”라는 짧은 안내만 있고, GPUI 웹사이트와 crates.io 페이지 링크가 함께 있다.",
+      "저장소 분리 뒤의 개발 일정이나 변경 내용은 본문이 없어 구체적으로 확인되지 않는다."
+    ],
+    "whyItMatters": "GPUI를 직접 가져다 쓰고 있다면 이제 zed-industries/gpui를 새 기준 저장소로 봐야 한다.",
+    "tags": [
+      "언어/런타임"
+    ]
+  }
+]
