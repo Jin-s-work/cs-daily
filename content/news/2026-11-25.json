@@ -1,0 +1,132 @@
+[
+  {
+    "id": "dffb7966240e354a814968544f8a0de8e4efee51",
+    "title": "Grafana 12.4.16, 13.0.14, 13.1.11, 13.2.7, 13.3.2 (여러 CVE 관련)",
+    "url": "https://news.hada.io/topic?id=37814&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-25T03:36:00.000Z",
+    "summary": [
+      "Grafana가 여러 CVE에 대응하는 12.4.16, 13.0.14 등 새 버전을 내놨다.",
+      "13.3.2가 Enterprise 다운로드 페이지의 기본 선택이고, OSS와 Enterprise 기능 구성이 함께 안내된다.",
+      "발췌문에는 CVE 번호와 취약점 내용, 각 버전에 적용된 수정 사항이 없어 실제 영향은 확인되지 않는다."
+    ],
+    "whyItMatters": "Grafana를 운영 중이라면 현재 브랜치에 맞는 보안 수정 버전으로 업데이트해야 한다.",
+    "tags": [
+      "보안",
+      "인프라"
+    ]
+  },
+  {
+    "id": "30d03f10571df261b5292c7ed8611606d51256a4",
+    "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+    "source": "hackernews",
+    "publishedAt": "2026-11-25T01:19:26.000Z",
+    "summary": [
+      "OpenAI의 math 저장소 링크에 행렬 곱셈 지수가 Θ(n^2.25)라고 적힌 PDF가 올라왔다.",
+      "링크 제목과 GitHub 경로만 확인되며, 증명이나 기존 기록과의 차이는 발췌문에 없다.",
+      "본문이 없어 이 지수가 어떤 행렬 크기와 알고리즘 조건에서 나온 결과인지는 확인되지 않는다."
+    ],
+    "whyItMatters": "행렬 곱셈 성능을 다루는 코드라면 논문 본문과 재현 조건을 확인하기 전에는 알고리즘을 바꾸지 않는 게 맞다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "f527f13aec2688818c6bb841ebc04b33b47acc6b",
+    "title": "SAMA: Training-Free Consensus Ridge Tracking for Camera-Based Heart Rate on Five Public Datasets",
+    "url": "https://arxiv.org/abs/2611.28185",
+    "source": "arxiv",
+    "publishedAt": "2026-11-24T05:00:00.000Z",
+    "summary": [
+      "SAMA라는 학습 없는 카메라 심박수 추정기가 공개됐고, 5개 공개 데이터셋에서 평가됐다.",
+      "POS·CHROM 스펙트럼을 합쳐 Viterbi로 추적해, 10초 MAE는 5.05bpm으로 POS의 6.59보다 낮았다.",
+      "학습과 데이터셋별 튜닝은 없었지만, UBFC-rPPG에서는 최고 성능 신경망을 넘지 못했다."
+    ],
+    "whyItMatters": "카메라 심박수를 짧은 구간별로 재는 실험이라면, 전체 영상 평균 대신 SAMA의 창별 신뢰도를 함께 기록한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "d7e520bf076b77442034ab49a6ad2cea8800b2f9",
+    "title": "Matrix Multiplication의 Θ(n^2.25) 시간 복잡도 [pdf]",
+    "url": "https://news.hada.io/topic?id=37813&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-25T03:33:00.000Z",
+    "summary": [
+      "Matrix Multiplication 관련 논문 제목에 Θ(n^2.25) 시간 복잡도가 제시됐다.",
+      "다만 발췌에는 알고리즘의 구성이나 기존 방법과의 차이가 적혀 있지 않다.",
+      "PDF 원문을 확인하지 않으면 구체적인 적용 조건과 실제 성능은 알 수 없다."
+    ],
+    "whyItMatters": "행렬 곱셈 최적화를 하려면 Θ(n^2.25)를 곧바로 코드에 옮기지 말고 PDF에서 전제 조건과 구현 방법부터 확인해야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "2ed7b5c78e4dc0512e24c089e33e31a0029eadaf",
+    "title": "Heart attack and stroke risk detectable decades in advance",
+    "url": "https://www.ed.ac.uk/news/heart-attack-and-stroke-risk-detectable-decades-in-advance",
+    "source": "hackernews",
+    "publishedAt": "2026-11-24T21:51:21.000Z",
+    "summary": [
+      "영국 연구팀이 심혈관질환 위험 신호를 최대 30년 전부터 찾을 수 있다고 분석했다.",
+      "1985~2019년 10만 명 이상 자료에서 혈압·당뇨·신장 기능과 혈액 차이를 함께 살폈다.",
+      "심장마비나 뇌졸중을 겪은 사람은 사건 10여 년 전부터 혈액 차이가 나타났지만, 예방 효과는 확인되지 않았다."
+    ],
+    "whyItMatters": "위험 예측 모델을 만든다면 단일 지표 대신 장기간의 혈압·당뇨·신장 기능과 혈액 지표를 함께 넣어야 한다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "e01f40ad4660d75cbfa576c0ebda57e6b319717b",
+    "title": "torchtsetlin: Fast, Interpretable Tsetlin Machines for PyTorch",
+    "url": "https://arxiv.org/abs/2611.28195",
+    "source": "arxiv",
+    "publishedAt": "2026-11-24T05:00:00.000Z",
+    "summary": [
+      "torchtsetlin이 Tsetlin Machine을 일반 PyTorch 모듈로 구현한 패키지로 나왔다.",
+      "Type I·II 피드백을 이벤트 카운트로 묶어 미니배치마다 반영하며, GPU 학습이 기존 구현보다 최대 81.2배 빨라졌다.",
+      "10개 벤치마크에서 비교했고 가장 작은 두 개를 제외한 결과이며, pure Python·MIT 라이선스로 PyPI에 올라왔다."
+    ],
+    "whyItMatters": "PyTorch 학습 코드에서 Tsetlin Machine을 별도 래퍼 없이 GPU 모델처럼 다루고 기존 구현보다 빠르게 실험할 수 있다.",
+    "tags": [
+      "AI/LLM",
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "30415cd6aac8d37e1483ec266224a91a5c000bef",
+    "title": "심장마비와 뇌졸중 위험, 수십 년 전에 감지 가능",
+    "url": "https://news.hada.io/topic?id=37812&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-25T02:33:32.000Z",
+    "summary": [
+      "심혈관질환 위험 요인의 장기 변화를 보면 최대 30년 전 위험군을 가릴 수 있다는 연구가 나왔다.",
+      "미국·노르웨이·영국 10만 명 이상 자료에서 발병군의 수축기 혈압은 30년 전부터 평균 4mmHg 높았다.",
+      "발병 시점이 가까워지면 혈압 차이는 7mmHg까지 커졌지만 개인별 예측 정확도는 확인되지 않았다."
+    ],
+    "whyItMatters": "장기 건강검진 데이터를 다룬다면 현재 수치만 보지 말고 수십 년간의 혈압 추이를 함께 봐야 한다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "3c6728c1bfd198791155e7911f8c578086a9a218",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-24T21:02:22.000Z",
+    "summary": [
+      "OpenAI가 GPT-6 계열 모델의 단백질 설계 능력을 연구 결과와 함께 공개했다.",
+      "모델은 전문 생물학 모델 호출 없이 추론과 코드로 단백질 구조와 서열을 만들었다.",
+      "GPT-6.2 설계 단백질은 5개 표적에서 결합 증거를 보였지만, 후보 선별에는 전문 모델이 쓰였다."
+    ],
+    "whyItMatters": "단백질 설계 파이프라인을 만든다면 GPT-6의 생성 결과만 믿지 말고 전문 모델과 실험 검증 단계를 함께 둬야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  }
+]
