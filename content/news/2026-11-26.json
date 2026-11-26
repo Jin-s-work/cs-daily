@@ -1,0 +1,134 @@
+[
+  {
+    "id": "a170b285ef7c8e860b40f207609805fd218cb8fa",
+    "title": "Show GN: Herdr Git Mods - 레이아웃은 그대로, Git 작업은 하나의 Pane에",
+    "url": "https://news.hada.io/topic?id=37873&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-26T02:06:59.000Z",
+    "summary": [
+      "Herdr Git Mods는 Herdr App용으로 다시 만들어져 기존 레이아웃을 그대로 둔다.",
+      "⌘G를 누르면 같은 탭 오른쪽에 열리고, 변경 파일·스테이징·커밋을 한 Pane에서 처리한다.",
+      "한 번 더 ⌘G를 누르면 닫히고, 두 커밋이나 브랜치의 diff를 나란히 보며 줄별 이력·인터랙티브 리베이스도 쓸 수 있다."
+    ],
+    "whyItMatters": "Herdr App에서 Git 작업을 자주 한다면 레이아웃 파일을 건드리지 않고 필요한 작업을 한 Pane으로 묶을 수 있다.",
+    "tags": [
+      "인프라"
+    ]
+  },
+  {
+    "id": "0452d68d882789d30409d75414f21f66df6253ef",
+    "title": "Jev is probably Qwen3.5-35B-A3B",
+    "url": "https://modaic.dev/blog/latency-doesnt-lie",
+    "source": "hackernews",
+    "publishedAt": "2026-11-25T22:57:04.000Z",
+    "summary": [
+      "Modaic 블로그는 Jev가 아마도 Qwen3.5-35B-A3B라고 추정한다.",
+      "제목에서 Qwen3.5-35B-A3B를 Jev와 연결하고, 지연 시간으로 추정하는 글임을 알 수 있다.",
+      "본문 발췌가 없어 실제 측정값과 비교 방식은 아직 구체적으로 확인되지 않는다."
+    ],
+    "whyItMatters": "Jev의 기반 모델을 확인하려는 중이라면, 이 글만으로 결론 내리지 말고 본문 측정값이 필요하다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "dce071d6582af077815b5bde735cee03578de8cf",
+    "title": "Irreducible Governance Structure for Autonomous Agent Systems: Fair Allocation, Strategy-Proofness, and Multi-Scale Composition",
+    "url": "https://arxiv.org/abs/2611.31284",
+    "source": "arxiv",
+    "publishedAt": "2026-11-25T05:00:00.000Z",
+    "summary": [
+      "자율 에이전트 거버넌스에서 실행 통제뿐 아니라 누가 행동할지의 배분도 핵심이라고 분석했다.",
+      "자원 제약 아래 배분은 공정성·효율성·전략 조작 저항을 동시에 만족할 수 없고, 시간·상태·행동·인구 차원으로 나뉜다.",
+      "유한한 관측성에서는 네 차원을 하나로 합칠 수 없고, 층을 제거하거나 근사하면 정확성·안정성의 실패가 반복됐다."
+    ],
+    "whyItMatters": "에이전트가 실행할 자원을 배분하는 시스템이라면 권한 부여와 실행 검사를 별도 층으로 설계해야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "4dc12f20edd5a52cdedf05cbe97643d9b4f3e74f",
+    "title": "1인 조직이 온다",
+    "url": "https://news.hada.io/topic?id=37871&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-26T02:00:02.000Z",
+    "summary": [
+      "AI 에이전트와 지식 생산 시스템으로 혼자서도 연구기관처럼 일하는 조직 모델이 소개됐다.",
+      "Digital Embassy는 매일 뉴스 2만 5,000건을 읽고 외교 전문 22건을 발행한다.",
+      "전문가의 일은 직접 쓰기보다 출처·검증·문체 규칙을 정해 결과물에 반복 적용하는 쪽으로 바뀐다."
+    ],
+    "whyItMatters": "조사와 집필을 반복하는 팀이라면 사람 수를 늘리기 전에 출처와 검증 규칙부터 시스템에 넣게 된다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "f63f4cad14680799588db9f6b447a683c8a33a0b",
+    "title": "Much shorter version of GRH Lean verification from Anthropic",
+    "url": "https://github.com/lsernau/grh-lean",
+    "source": "hackernews",
+    "publishedAt": "2026-11-25T21:48:10.000Z",
+    "summary": [
+      "Anthropic의 GRH Lean 검증을 더 짧게 줄인 코드가 GitHub 저장소로 올라왔다.",
+      "저장소 설명은 이를 Lean 4로 작성한 Generalized Riemann Hypothesis의 짧은 증명이라고 적었다.",
+      "발췌에는 증명의 실제 내용과 검증 방식이 없어, 수학적 타당성은 확인되지 않는다."
+    ],
+    "whyItMatters": "Lean 4에서 GRH 형식화 사례를 찾고 있었다면, 짧은 구현을 바로 확인할 수 있다.",
+    "tags": [
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "b02e0bf3eddf43d7b70d25d05af8847b6ea64a6e",
+    "title": "MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake",
+    "url": "https://arxiv.org/abs/2611.31301",
+    "source": "arxiv",
+    "publishedAt": "2026-11-25T05:00:00.000Z",
+    "summary": [
+      "MOZAIC이 오디오·비디오 딥페이크를 구분하는 4-way 벤치마크로 나왔다.",
+      "원본마다 실제·가짜 영상과 음성 네 조합을 만들었고, 137,745개 클립과 4개 과제를 담았다.",
+      "최고 MLLM은 4-way 판별 35.6%에 그쳤고, 생성기를 학습에서 빼면 탐지기 정확도도 78.3%로 떨어졌다."
+    ],
+    "whyItMatters": "딥페이크 탐지기를 만들고 있다면 영상과 음성 중 무엇에 의존하는지 따로 검증해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "보안"
+    ]
+  },
+  {
+    "id": "fe4f9aa174b5694b17fb5f4304c1cf3d378d45b2",
+    "title": "우리가 알던 기능 발견 방식의 종말",
+    "url": "https://news.hada.io/topic?id=37870&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-26T01:50:02.000Z",
+    "summary": [
+      "AI가 기능을 찾는 일을 넘어, 사용자의 목표를 받아 필요한 기능을 직접 실행하는 흐름이 커진다.",
+      "에이전트가 API와 MCP로 여러 제품의 기능을 호출하면, 사용자는 앱을 열고 버튼을 찾지 않아도 된다.",
+      "기능이 많아질수록 제품은 복잡해졌지만, AI 중심 방식이 실제로 어떤 앱까지 대체할지는 아직 모른다."
+    ],
+    "whyItMatters": "새 기능을 버튼과 메뉴에 넣는 대신, 에이전트가 호출할 API와 MCP 인터페이스를 먼저 설계하게 된다.",
+    "tags": [
+      "AI/LLM",
+      "웹"
+    ]
+  },
+  {
+    "id": "dc69597abec1a000fbd1073bef9d48a796cd0041",
+    "title": "The New York Times warns photographers not to update Photoshop over AI features",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+    "source": "hackernews",
+    "publishedAt": "2026-11-25T21:18:02.000Z",
+    "summary": [
+      "The New York Times가 사진가들에게 AI 기능을 이유로 Photoshop 업데이트를 미루라고 경고했다.",
+      "경고 대상은 사진 작업자이며, 업데이트를 피하라는 이유로 AI 기능이 언급됐다.",
+      "본문이 없어 어떤 기능과 버전이 문제인지, 실제로 업데이트를 막았는지는 확인되지 않는다."
+    ],
+    "whyItMatters": "Photoshop 업데이트를 관리하는 사진 작업자는 AI 기능이 들어간 버전을 바로 배포하지 말고 영향부터 확인하게 된다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  }
+]
