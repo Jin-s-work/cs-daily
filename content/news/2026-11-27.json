@@ -1,0 +1,135 @@
+[
+  {
+    "id": "d4e65f822d4f0c46c5611de42cb94cd552874a10",
+    "title": "Show GN: RealView - 머스크가 공개한 테슬라 Reality View 구조를 코드로 구현, 맥북 한 대로 학습",
+    "url": "https://news.hada.io/topic?id=37934&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-27T02:49:37.000Z",
+    "summary": [
+      "Show GN: RealView가 테슬라 Reality View 구조를 코드로 재현하고 Apache-2.0으로 코드와 가중치를 풀었다.",
+      "DINOv2-small을 고정한 3,300만 파라미터 확산 트랜스포머가 mean-flow로 다음 8프레임을 한 번에 만든다.",
+      "comma2k19의 21개 주행 중 19개로 학습했고, 나머지 2개는 학습에서 제외했다."
+    ],
+    "whyItMatters": "테슬라와 비슷한 화면 생성 흐름을 직접 돌려보고 싶다면, 맥북 한 대로 재현 가능한 코드와 가중치가 생겼다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "19dd4641586dbe86ba4d9356ec9f66099654f309",
+    "title": "AI made self-hosting fun again",
+    "url": "https://janlukas.blog/posts/ai-self-hosting",
+    "source": "hackernews",
+    "publishedAt": "2026-11-26T21:47:45.000Z",
+    "summary": [
+      "AI 코딩 에이전트 덕분에 한 블로거가 셀프호스팅 실험을 다시 즐기게 됐다.",
+      "Docker Compose와 스크립트 등 Git에 둔 인프라 설정을 에이전트로 수정·자동화한다.",
+      "NixOS 같은 기술도 시도하기 쉬워졌지만, 발췌문이 끊겨 이후 경험과 한계는 확인되지 않는다."
+    ],
+    "whyItMatters": "인프라 설정이 Git에 모여 있다면 새 서비스를 시험하고 운영 자동화를 바꾸는 부담이 줄어든다.",
+    "tags": [
+      "AI/LLM",
+      "인프라"
+    ]
+  },
+  {
+    "id": "5aa9e3310d138da4f1569d24cfd44199dfdafa55",
+    "title": "Context Scaling: A New Frontier of AI Scaling",
+    "url": "https://arxiv.org/abs/2611.33160",
+    "source": "arxiv",
+    "publishedAt": "2026-11-26T05:00:00.000Z",
+    "summary": [
+      "새 논문이 모델 크기보다 배포 상태를 확보하는 ‘context scaling’을 AI 확장의 축으로 제안했다.",
+      "논문은 학습·추론·컨텍스트 인프라를 세 예산으로 나누고, 상태를 수집·표현·전달·평가·저장하는 과정을 제시했다.",
+      "효과는 작업과 개입에 따라 달라지며, 가용성·충실도·선택·활용 실패를 따로 평가해야 한다는 제안이다."
+    ],
+    "whyItMatters": "에이전트가 최신 저장소·도구 기록·센서 상태를 놓친다면 모델을 키우기 전에 컨텍스트 수집과 전달 경로부터 점검하게 된다.",
+    "tags": [
+      "AI/LLM",
+      "인프라"
+    ]
+  },
+  {
+    "id": "7997f1b6eca46d042395ef3ac94e024b69d17d9e",
+    "title": "USAID Files - 빅테크 협력과 허위정보 대응에 관한 내부 자료",
+    "url": "https://news.hada.io/topic?id=37933&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-27T02:37:16.000Z",
+    "summary": [
+      "USAID 내부 이메일과 브리핑 문서가 공개됐고, 빅테크 협력 관련 법률 자문도 포함됐다.",
+      "직원용 웨비나는 봇·알고리듬 조작·전문 트롤을 허위정보 수단으로 나눠 선거 개입 사례를 분석했다.",
+      "필리핀과 나이지리아 사례, 탐지·공개와 플랫폼 투명성 같은 대응책이 담겼지만 전체 내용은 확인되지 않는다."
+    ],
+    "whyItMatters": "플랫폼 협업이나 허위정보 탐지 업무를 한다면, 공개 범위와 투명성 문제를 함께 기록해야 한다.",
+    "tags": [
+      "보안",
+      "업계"
+    ]
+  },
+  {
+    "id": "1f02c916626f9d14e7d69caa007191d4e2eaac3f",
+    "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
+    "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-26T21:08:05.000Z",
+    "summary": [
+      "파키스탄 건축가 Kamil Khan Mumtaz의 작품과 경력을 다룬 사진 에세이가 나왔다.",
+      "라호르의 전통 건축을 바탕으로 한 설계와 재료, 장인 기술, 세부 장식이 주요 사례로 담겼다.",
+      "현지에서는 널리 존경받지만 해외에는 거의 알려지지 않았고, 작품 사진 상당수는 해외에 처음 소개됐다."
+    ],
+    "whyItMatters": "건축 사례를 찾는다면 서구 매체에 자주 등장하지 않는 파키스탄의 전통 계승형 설계도 함께 보게 된다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "3965806fbc782475e1bd8e204a8e61c6620fea9a",
+    "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
+    "url": "https://arxiv.org/abs/2611.33161",
+    "source": "arxiv",
+    "publishedAt": "2026-11-26T05:00:00.000Z",
+    "summary": [
+      "LLM·VLM이 여러 답을 만들 때 하드 체크와 소프트 점수로 최종 답을 고르는 방법을 제안했다.",
+      "코드 보안과 검색 QA에서 첫 답이 약할수록 효과가 컸고, 각각 최대 +0.28과 +0.21 올랐다.",
+      "소프트 체크를 고르고 가중치를 정하는 구성 요소는 단순한 방식보다 측정 가능한 이득이 없었다."
+    ],
+    "whyItMatters": "LLM 출력에서 유창함보다 보안과 정답 여부를 우선해야 한다면 하드 체크를 후보 선택 과정에 넣게 된다.",
+    "tags": [
+      "AI/LLM",
+      "보안"
+    ]
+  },
+  {
+    "id": "17e124a0150f1fbe18a31185db51f36733aaad97",
+    "title": "Show GN: ARCUS-STACK - 매번하는 반복을 조금 더 똑똑하게, 여러 AI 코딩 에이전트에게 시킬 수 있는 스킬팩",
+    "url": "https://news.hada.io/topic?id=37932&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-27T02:31:08.000Z",
+    "summary": [
+      "ARCUS-STACK이라는 AI 코딩 에이전트용 스킬팩 프로젝트가 나왔다.",
+      "SKILL.md 하나로 Claude Code, Codex, Cursor 등 여러 에이전트가 같은 지침을 읽는다.",
+      "MCP 서버 없이 마크다운만 쓰며 MIT 라이선스지만, 실제 자동화 범위는 본문 확인이 필요하다."
+    ],
+    "whyItMatters": "여러 에이전트를 번갈아 쓴다면 도구마다 규칙 파일을 다시 만들지 않고 같은 SKILL.md를 재사용하면 된다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "14a3cf224a9661ad7ac236979a2cc78d92f32f04",
+    "title": "Company Culture = Slack Emoji ÷ √Headcount",
+    "url": "https://lia.mg/posts/measuring-company-culture-with-slack-emoji/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-26T20:49:49.000Z",
+    "summary": [
+      "Liam Galvin이 Slack 커스텀 이모지 수로 회사 문화를 재는 공식을 글로 풀었다.",
+      "문화 점수는 Slack 커스텀 이모지 개수를 사용자 수의 제곱근으로 나눈 값이다.",
+      "이건 실증 연구가 아니라 기존 문화 측정법을 비튼 글이라 실제 지표로 검증된 내용은 아니다."
+    ],
+    "whyItMatters": "Slack 이모지 개수를 팀 분위기의 정량 지표로 쓰려 했다면, 이 공식은 농담이지 의사결정 근거가 아니다.",
+    "tags": [
+      "업계",
+      "웹"
+    ]
+  }
+]
