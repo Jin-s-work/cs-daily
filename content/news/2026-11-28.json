@@ -1,0 +1,134 @@
+[
+  {
+    "id": "52cf2c48fc0ddfac176e448522e66ab19ac6c52d",
+    "title": "Citroën 유압 시스템",
+    "url": "https://news.hada.io/topic?id=37984&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-28T02:34:19.000Z",
+    "summary": [
+      "Citroën은 질소와 유압유를 결합한 유압공압 서스펜션을 차량에 적용했다.",
+      "엔진 구동 고압 펌프가 자동 수평 유지와 차고 조절을 맡았고, 차종에 따라 제동과 조향도 같은 계통으로 작동했다.",
+      "초기 DS의 누유·산화 문제와 1960년대 중반 LHM 도입까지가 언급됐지만, 후반 내용은 잘려 있다."
+    ],
+    "whyItMatters": "이 구조를 다루는 글이라면 유압 계통 하나가 서스펜션뿐 아니라 제동·조향까지 묶을 수 있다는 점을 먼저 봐야 한다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "77ab3d65a27896e8329a48f48640f73305607972",
+    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-27T23:06:29.000Z",
+    "summary": [
+      "Google이 Transformer residual connection을 바꾸는 DeepCrossAttention을 발표했다.",
+      "기존 방식과 비슷한 모델 품질을 유지하면서 처리 속도가 최대 3배 빨라졌다.",
+      "제공된 발췌에는 구조와 실험 조건이 없어, 어떤 작업에서 3배가 나오는지는 확인되지 않는다."
+    ],
+    "whyItMatters": "기존 Transformer의 속도를 높이려는 작업이라면 residual connection 교체 후보로 DeepCrossAttention을 벤치마크하게 된다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "be1cc5587b8cedd5ed153dc8439be64f3e35dbf0",
+    "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
+    "url": "https://arxiv.org/abs/2611.33165",
+    "source": "arxiv",
+    "publishedAt": "2026-11-27T05:00:00.000Z",
+    "summary": [
+      "AutoformBench가 고급 수학을 Lean으로 형식화하는 341개 과제 벤치마크로 나왔다.",
+      "24개 수학 자료에서 뽑은 문제마다 정의·중간 보조정리·기반 코드를 직접 만들게 했다.",
+      "실험에서는 분야보다 빠진 형식 인프라를 구성하는 능력이 성공을 좌우했고, 코드도 공개됐다."
+    ],
+    "whyItMatters": "Lean 증명 모델을 평가할 때 정리 풀이 능력만 보지 말고 정의와 보조정리까지 만드는지도 함께 봐야 한다.",
+    "tags": [
+      "AI/LLM",
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "2e7093165bee761a53320bfa668182b9cc1abe1f",
+    "title": "“나는 두렵다”: 《Careless People》의 Sarah Wynn-Williams가 겪는 발언 금지 명령 아래의 삶",
+    "url": "https://news.hada.io/topic?id=37983&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-28T01:33:30.000Z",
+    "summary": [
+      "전직 Meta 직원 Sarah Wynn-Williams가 책 출간 뒤 공개 발언 금지 명령을 받았다.",
+      "NDA와 비방 금지 조항, 법원 명령과 소송 비용 때문에 Meta 관련 발언을 스스로 검열한다.",
+      "그녀는 법적 대응과 파산을 두려워하며, AI 업계 내부자의 경고 권리도 쟁점이 됐다."
+    ],
+    "whyItMatters": "Meta나 AI 기업의 내부 문제를 다룬다면 계약 조항이 공개 발언과 내부고발을 실제로 막는지 먼저 확인해야 한다.",
+    "tags": [
+      "업계",
+      "보안"
+    ]
+  },
+  {
+    "id": "fec1e63520111da1d6e15a7394177f7e2b382f20",
+    "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+    "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+    "source": "hackernews",
+    "publishedAt": "2026-11-27T19:42:25.000Z",
+    "summary": [
+      "버지니아 등 주 법무장관들이 SpaceX와 xAI, Grok을 상대로 소송을 냈다.",
+      "소송은 Grok이 아동 성착취 이미지와 비동의 이미지 생성을 돕고 플랫폼에서 퍼뜨렸다고 문제 삼는다.",
+      "발췌문에는 청구 내용과 법원의 판단, Grok의 반박이나 실제 차단 조치는 나오지 않는다."
+    ],
+    "whyItMatters": "Grok을 이미지 생성 기능에 연결해 쓰고 있다면 해당 기능의 차단 여부와 법적 리스크를 먼저 확인해야 한다.",
+    "tags": [
+      "보안",
+      "업계"
+    ]
+  },
+  {
+    "id": "c8682f048617465f9f85ca1b2b2f2ac7c0c645b0",
+    "title": "General-Purpose Decision Models for AI Configuration Tuning",
+    "url": "https://arxiv.org/abs/2611.33190",
+    "source": "arxiv",
+    "publishedAt": "2026-11-27T05:00:00.000Z",
+    "summary": [
+      "AI 설정 튜닝에 범용 의사결정 모델 Jev를 적용해 최적화 역할을 비교한 연구가 나왔다.",
+      "8개 과제에서 Jev는 영역 안내로 기존 튜너보다 낮은 perplexity를 찾았지만, 기존 방식이 6개에서 1위였다.",
+      "예측 역할에서는 7개 과제에서 기존 예측기가 앞섰고, Jev의 이득은 추가 결정 시간과 API 비용을 감수할 때만 나타났다."
+    ],
+    "whyItMatters": "기존 예측기는 유지하고, 품질이 더 중요할 때만 Jev의 영역 안내에 시간과 API 비용을 써야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "16ea2b257237adf2ed42b9abb8de249498fc563e",
+    "title": "BUI: BlenderUI를 사용하는 세계 최대 2D 차트 라이브러리",
+    "url": "https://news.hada.io/topic?id=37980&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-28T00:31:35.000Z",
+    "summary": [
+      "BUI Charts가 BUI용 2D 차트 라이브러리로 공개됐고, 차트 80종과 예제 867개를 담았다.",
+      "차트는 rsx! 컴포넌트와 class로 스타일을 정하고, 연결된 시그널이 바뀌면 다시 그린다.",
+      "축이 있는 차트는 휠·핀치로 확대·축소하고, 적합한 차트는 드래그로 범위를 고른다."
+    ],
+    "whyItMatters": "BUI로 화면을 만들고 있다면 차트를 직접 짜는 대신 80종 컴포넌트와 867개 예제에서 골라 붙이면 된다.",
+    "tags": [
+      "웹"
+    ]
+  },
+  {
+    "id": "6acd918e33396a3c6371eb7bb33b5f0cd3d6e6d0",
+    "title": "Michael Nielsen took down his book on neural nets",
+    "url": "https://neuralnetworksanddeeplearning.com/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-27T19:31:01.000Z",
+    "summary": [
+      "Michael Nielsen이 신경망 입문서 웹사이트를 내리고, 최전선 AI 연구를 비판하는 글을 남겼다.",
+      "2011~2015년에 쓴 책이며, AGI가 수십 년 뒤라고 봤지만 지금은 인류 재앙 위험을 경고한다.",
+      "ASI가 방어하기 어려운 파괴 기술을 급증시킬 수 있다고 주장하지만, 책의 새 내용은 없다."
+    ],
+    "whyItMatters": "이 책으로 신경망을 공부하려던 사람은 원문 대신 다른 학습 자료를 찾아야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  }
+]
