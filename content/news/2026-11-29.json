@@ -1,0 +1,117 @@
+[
+  {
+    "id": "769684afcfbd2271cfc054c808ce6f4457341ebe",
+    "title": "PocketBase가 GitHub를 떠남",
+    "url": "https://news.hada.io/topic?id=38039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-29T01:31:37.000Z",
+    "summary": [
+      "PocketBase 저장소가 GitHub에서 별도의 새 사이트로 이전했고, 신규 개발도 그곳에서 진행된다.",
+      "GitHub 미러는 없고, 릴리스와 보안 업데이트 알림은 새 사이트에서 다시 구독해야 한다.",
+      "기존 GitHub 저장소의 이후 운영 방식과 새 사이트의 구체적인 주소는 발췌에서 확인되지 않는다."
+    ],
+    "whyItMatters": "PocketBase를 따라가거나 보안 알림을 놓치지 않으려면 GitHub 감시 대신 새 사이트 구독으로 바꿔야 한다.",
+    "tags": [
+      "웹",
+      "업계"
+    ]
+  },
+  {
+    "id": "7e44fa4e8d4d50156a2b952c7a07d6801e59a233",
+    "title": "PocketBase has moved off GitHub",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "source": "hackernews",
+    "publishedAt": "2026-11-28T22:12:15.000Z",
+    "summary": [
+      "PocketBase가 GitHub를 떠났고, 프로젝트의 새 홈 주소를 알렸다.",
+      "GitHub 저장소는 2026년 10월 26일 보관 처리돼 읽기 전용이 됐다.",
+      "새 주소는 ganigeorgiev.com/pocketbase이며, 이전 방식과 차이는 본문에 없다."
+    ],
+    "whyItMatters": "GitHub 저장소 URL을 자동화에 쓰고 있다면 새 홈 주소로 참조 경로를 바꿔야 한다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "446e5a85839a143f956d5d2b2d9ab365586bfe39",
+    "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
+    "url": "https://news.hada.io/topic?id=38035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-29T00:40:02.000Z",
+    "summary": [
+      "Grok Bot 팀의 Lauren Tan이 에이전트가 만든 코드를 검토·병합하는 방식을 소개했다.",
+      "한 달 PR 약 3,000건을 프로덕션에 반영하고, 6개월에 걸쳐 자는 동안에도 병합되는 환경을 만들었다.",
+      "에이전트는 기존 코드의 편법도 따라 하며, TLA+와 Lean 검증은 아직 실험 단계다."
+    ],
+    "whyItMatters": "에이전트 코딩을 늘릴 생각이라면 리뷰 지적을 린트와 API 설계에 넣고 실행 검증까지 자동화해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "b48e4b0df7f3aa2679aa211368bfba0e5854c072",
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "url": "https://tinysfo.com/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-28T20:19:37.000Z",
+    "summary": [
+      "브라우저에서 실제 SFO를 작게 재현한 프로젝트가 Show HN에 올라왔다.",
+      "실시간 비행기와 실제 ATC, 커스텀 도색, AirTrain과 BART가 들어가고 이스터에그도 많다.",
+      "사이트의 구체적인 구현 방식과 데이터 출처는 본문만으로 확인되지 않는다."
+    ],
+    "whyItMatters": "브라우저에서 항공기와 공항 교통을 함께 보여주는 작은 시각화 사례를 바로 실행해 볼 수 있다.",
+    "tags": [
+      "웹"
+    ]
+  },
+  {
+    "id": "66a6004e588bab0782b7a3ee1a9a5153269b4b54",
+    "title": "npkill - node_modules와 빌드 캐시를 찾아 지우는 터미널 도구",
+    "url": "https://news.hada.io/topic?id=38033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-29T00:30:02.000Z",
+    "summary": [
+      "npkill이 현재 폴더 아래의 node_modules와 빌드 캐시를 찾아 지우는 터미널 도구로 소개됐다.",
+      "폴더 용량과 마지막 변경 시점을 보여주고, 경로나 정규식과 90일 기준으로 결과를 좁힌다.",
+      "1.0부터 20개 프로필을 쓰며, Rust의 target은 Cargo.toml이 있을 때 결과에 표시된다."
+    ],
+    "whyItMatters": "node_modules와 .next가 쌓인 저장 공간을 찾느라 du를 뒤질 필요 없이 npkill로 오래된 개발 폴더만 골라 지우면 된다.",
+    "tags": [
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "a13d283d3b40fd3ef1d0edaa00ba60b7531e651b",
+    "title": "Gmail \"Send as\" ends January 2027",
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "source": "hackernews",
+    "publishedAt": "2026-11-28T20:07:37.000Z",
+    "summary": [
+      "Google이 2027년 1월부터 Gmail의 외부 주소 ‘Send as’를 없앤다.",
+      "Cloudflare Email Routing으로 Gmail에 전달받아도 답장은 @gmail.com으로 나간다.",
+      "메일 전달은 계속되지만, 도메인 주소로 답하려면 SMTP 서버나 별도 메일 호스트가 필요하다."
+    ],
+    "whyItMatters": "Cloudflare Email Routing을 쓰고 있다면 2027년 1월 전에 답장 발신 경로를 바꿔야 한다.",
+    "tags": [
+      "웹",
+      "인프라"
+    ]
+  },
+  {
+    "id": "eb76bc4f65d2ef4ce97a962d4b2cee687d94c073",
+    "title": "내 게임을 C3로 다시 작성했다",
+    "url": "https://news.hada.io/topic?id=38031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-11-29T00:08:40.000Z",
+    "summary": [
+      "Traction Point가 핫 리로드 개발 흐름에 맞추려고 게임 코드 전체를 Zig에서 C3로 바꿨다.",
+      "10만 줄이 넘는 Zig 디버그 빌드는 24초, 한 줄 수정도 15초 이상 걸렸지만 C3는 캐시 없이 약 3초였다.",
+      "C3의 GC·RAII 없는 메모리 모델과 WASM 컴파일은 맞았지만 기존 모딩 SDK의 C3 연동 여부는 확인되지 않는다."
+    ],
+    "whyItMatters": "Windows에서 핫 리로드를 반복한다면 C3로 바꿔 빌드 대기 시간을 줄이는 선택지가 생긴다.",
+    "tags": [
+      "언어/런타임"
+    ]
+  }
+]
