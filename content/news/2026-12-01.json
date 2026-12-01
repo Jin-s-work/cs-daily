@@ -1,0 +1,134 @@
+[
+  {
+    "id": "2dc2c9bbda2ced53a7d8e36e461f5f0d31b5e714",
+    "title": "Show GN: KoTag Guard - 위인명과 고객명을 구분해 마스킹하는 로컬 한국어 LLM 프록시",
+    "url": "https://news.hada.io/topic?id=38185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-01T08:37:11.000Z",
+    "summary": [
+      "KoTag Guard와 전용 한국어 모델 kotag-guard-0.8B가 공개됐다.",
+      "한국어 인명과 비정형 주소를 자동 처리하고, 위인명·공개 지명은 일반 질의에서 구분해 마스킹하도록 설계됐다.",
+      "로컬에서 동작하는 오픈소스이며, 실제 처리 방식과 성능 수치는 발췌문에서 확인되지 않는다."
+    ],
+    "whyItMatters": "이력서를 LLM에 넣는 업무라면 개인정보를 외부로 보내기 전에 로컬 프록시에서 가명 처리하는 흐름으로 바뀐다.",
+    "tags": [
+      "AI/LLM",
+      "보안"
+    ]
+  },
+  {
+    "id": "79b71893e69dee6b7286f0331e269c733d918c8c",
+    "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+    "url": "https://blog.cloudflare.com/open-clairic/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-01T03:08:58.000Z",
+    "summary": [
+      "Cloudflare의 Clairic과 Clairic-flash 업데이트 모델이 open-weight로 공개됐다.",
+      "두 extraction 모델은 Cloudflare의 새 Workers AI Superintelligence 팀에서 나왔다.",
+      "본문 발췌에는 모델 크기, 라이선스, 사용 방법과 성능 수치가 아직 없다."
+    ],
+    "whyItMatters": "Clairic 계열을 후보로 두고 있었다면 이제 호스팅 API뿐 아니라 가중치 배포 여부도 확인해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "7c8cbf5eaf614d52701ac00d91e1e733d900b9ef",
+    "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+    "url": "https://arxiv.org/abs/2611.38066",
+    "source": "arxiv",
+    "publishedAt": "2026-12-01T05:00:00.000Z",
+    "summary": [
+      "TextCanvasBench가 긴 글과 여러 영역을 담은 이미지 생성 모델용 벤치마크로 나왔다.",
+      "1,600개 샘플을 8개 도메인과 38개 하위 분류로 나누고, 최대 1,000자 넘는 문장을 평가한다.",
+      "9개 오픈·클로즈드 모델에서 기존 점수가 비슷한 모델을 가려냈지만, 세부 결과 수치는 발췌에 없다."
+    ],
+    "whyItMatters": "텍스트가 많은 배너나 슬라이드를 생성한다면 OCR 정확도만 보지 말고 레이아웃과 블록 단위 평가까지 함께 봐야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "67b6c4a5bcd89c3a27c38d822f9283fa509f2e69",
+    "title": "Advent of Puzzles - 논리 퍼즐 25개로 구성된 어드벤트 캘린더",
+    "url": "https://news.hada.io/topic?id=38184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-01T08:31:15.000Z",
+    "summary": [
+      "Advent of Puzzles가 12월 1일부터 25일까지 매일 논리 퍼즐 하나를 여는 캘린더로 나왔다.",
+      "전체 25개 퍼즐 중 첫날의 Connect Dots는 바로 플레이할 수 있고, 2일차는 12월 2일 열린다.",
+      "3일차부터 25일차까지는 잠겨 있으며, 공개 전까지 카운트다운으로 대기 시간을 보여준다."
+    ],
+    "whyItMatters": "매일 짧은 퍼즐을 풀 계획이라면 12월 1일부터 하루에 하나씩 바로 플레이하면 된다.",
+    "tags": [
+      "웹"
+    ]
+  },
+  {
+    "id": "adb26b603a6879239faf1aaa3407deeb5ef9768c",
+    "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+    "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+    "source": "hackernews",
+    "publishedAt": "2026-12-01T00:50:51.000Z",
+    "summary": [
+      "자연적으로 붉은 머리카락과 마취 반응의 연관성을 Cleveland Clinic이 정리했다.",
+      "MC1R 유전자 변이가 있는 사람은 통증을 더 느끼고 국소·전신마취제가 더 필요할 수 있다는 연구가 있다.",
+      "다만 관련 연구는 오래됐고 규모가 작으며, 붉은 머리는 전 세계 인구의 2% 미만이다."
+    ],
+    "whyItMatters": "붉은 머리 환자의 시술을 맡는다면 마취 계획에서 통증 반응과 추가 투여 가능성을 미리 확인해야 한다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "427162fe21b6ec14e6a73748b06310aa9ea23c4c",
+    "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+    "url": "https://arxiv.org/abs/2611.38092",
+    "source": "arxiv",
+    "publishedAt": "2026-12-01T05:00:00.000Z",
+    "summary": [
+      "실제 취약점 재현 작업에서 신뢰할 수 없는 AI 에이전트 감시를 평가한 연구가 나왔다.",
+      "CyberGym 300개 에피소드와 25개 작업 군집에서 앵커를 빼자 action-only AUC가 +0.049 올랐다.",
+      "2% 감사 예산에서 우위는 +0.047이었지만 사전 기준을 못 넘었고, 실험은 에이전트와 환경 각각 하나였다."
+    ],
+    "whyItMatters": "취약점 재현 에이전트를 평가할 때 submit 성공 여부만 점수로 쓰지 말고, 모니터의 숫자 앵커와 감사 예산을 따로 검증해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "보안"
+    ]
+  },
+  {
+    "id": "2d4bafadb66dd108630c68aab792dc1415296133",
+    "title": "논문 작성은 더 이상 능력의 신호가 아니다",
+    "url": "https://news.hada.io/topic?id=38183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-01T06:32:50.000Z",
+    "summary": [
+      "AI 에이전트로 그래프·표·논의를 갖춘 그럴듯한 논문을 쉽게 만들 수 있다는 지적이 나왔다.",
+      "그는 이틀에 한 편 이상 만들 수 있다고 봤고, 과거 교수의 연간 생산량은 약 5편이었다.",
+      "사회적 규범은 늦게 따라가며, 문서 작성의 명성이 사라지는 시점은 아직 정해지지 않았다."
+    ],
+    "whyItMatters": "논문 초안 작성 능력만으로 연구자의 역량을 판단하거나 성과를 차별화하기 어려워진다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "8d9c957920a33234a2d29d2d95d06d853af2711d",
+    "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+    "url": "https://adventofpuzzles.io/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-01T00:01:11.000Z",
+    "summary": [
+      "Advent of Puzzles가 12월 1일부터 25일까지 매일 하나씩 푸는 인터랙티브 논리 퍼즐을 연다.",
+      "현재 첫날 퍼즐은 ‘Connect Dots’로 플레이할 수 있고, 2일차부터 25일차까지는 잠겨 있다.",
+      "퍼즐은 날짜에 맞춰 순차적으로 열리며, 로그인 필요 여부와 퍼즐의 구체적인 방식은 본문만으로 확인되지 않는다."
+    ],
+    "whyItMatters": "매일 짧은 퍼즐을 풀며 쉬는 시간을 만들려는 개발자라면 12월 1일부터 25일까지 접속할 일정이 생긴다.",
+    "tags": [
+      "웹"
+    ]
+  }
+]
