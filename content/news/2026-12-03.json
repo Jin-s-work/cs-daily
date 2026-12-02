@@ -1,0 +1,135 @@
+[
+  {
+    "id": "e08958ed2b8235e4e98d9749158d94ff35818976",
+    "title": "Tecolot - macOS 네이티브 터미널",
+    "url": "https://news.hada.io/topic?id=38250&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-02T14:01:39.000Z",
+    "summary": [
+      "Tecolot이 SwiftTerm 기반 엔진을 macOS 네이티브 앱으로 묶은 오픈 소스 터미널로 나왔다.",
+      "CoreText와 선택적 Metal 렌더링, 네이티브 탭·분할 창, 키보드 포커스 이동을 담았다.",
+      "셸·글꼴·환경 변수 프로필과 141개 테마를 설정할 수 있지만, macOS 버전과 호환 범위는 발췌만으로 확인되지 않는다."
+    ],
+    "whyItMatters": "macOS에서 기본 터미널을 바꿀 때는 탭·분할 창과 141개 테마를 갖춘 대안을 먼저 시험하게 된다.",
+    "tags": [
+      "인프라"
+    ]
+  },
+  {
+    "id": "486fe7ac69c0b9bb3b01c5442ce2a6f36e9f7504",
+    "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T15:52:27.000Z",
+    "summary": [
+      "NSA가 국가안보시스템 운영자와 공급업체에 PQC 전환을 즉시 앞당기라고 권고했다.",
+      "전환을 늦추면 민감 정보 노출과 비용 증가, 핵심 임무 중단 위험이 커진다고 설명했다.",
+      "발췌문에는 적용할 암호 방식이나 완료 시한 등 구체적인 전환 계획은 나오지 않는다."
+    ],
+    "whyItMatters": "국가안보 시스템과 연동하는 제품이라면 PQC 전환 일정과 암호 의존성을 지금부터 점검해야 한다.",
+    "tags": [
+      "보안",
+      "업계"
+    ]
+  },
+  {
+    "id": "29a3cc365ab0f6131f91f14694437dcc00151600",
+    "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+    "url": "https://arxiv.org/abs/2612.00004",
+    "source": "arxiv",
+    "publishedAt": "2026-12-02T05:00:00.000Z",
+    "summary": [
+      "배터리 열화 모델이 빠진 물리 메커니즘을 스스로 찾아 갱신하는 A2PN이 제안됐다.",
+      "모델 오차에서 나온 Awareness가 열화 원인을 경쟁시키고, 100사이클로 47개 배터리의 SoH를 예측했다.",
+      "SoH 0.8~0.2 범위에서 평균 오차는 0.016이었고, 자원 제한 edge 장치에서 온라인 실행됐다."
+    ],
+    "whyItMatters": "배터리 수명 예측기를 만들고 있다면, 초기 100사이클만 모아도 이후 열화를 추적하는 모델을 edge 장치에 올릴 수 있다.",
+    "tags": [
+      "AI/LLM",
+      "인프라"
+    ]
+  },
+  {
+    "id": "97eef72678d9f9898da828d8aa43739772cffcb1",
+    "title": "OpenMono: 오픈 소스 고정폭 글꼴",
+    "url": "https://news.hada.io/topic?id=38249&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-02T13:38:07.000Z",
+    "summary": [
+      "Anomaly가 OpenCode를 위해 만든 오픈 소스 고정폭 글꼴 OpenMono가 공개됐다.",
+      "Iosevka 맞춤 빌드로 9가지 굵기와 5가지 너비, 정자체·이탤릭체를 조합해 90개 스타일로 배포된다.",
+      "코드 합자 55개와 대체 글자 4개, 3,527자를 포함하지만 OpenMono Nerd의 전체 구성은 본문이 잘려 확인되지 않는다.!!!"
+    ],
+    "whyItMatters": "터미널과 편집기에서 쓸 글꼴을 찾는다면 TTF와 WOFF2 파일을 바로 내려받아 적용하면 된다.",
+    "tags": [
+      "웹"
+    ]
+  },
+  {
+    "id": "13a779a92103e3e603450db7ef9c6fd48ccd79fe",
+    "title": "Objections to \"AI\"",
+    "url": "https://eugenrochko.com/robots",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T14:34:39.000Z",
+    "summary": [
+      "Eugen Rochko가 LLM 사용과 소비에 반대하는 개인 문서를 정리했다.",
+      "창작물을 동의 없이 학습하고, 기후변화 속에서 큰 전력을 쓰며 결과 검증에도 추가 연산이 든다고 주장한다.",
+      "문서는 세 관점으로 나뉘지만 발췌문이 끝나 구체적인 나머지 논거는 확인되지 않는다."
+    ],
+    "whyItMatters": "LLM을 제품에 넣을 때 학습 데이터의 출처와 결과 검증 비용까지 요구사항에 포함하게 된다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "af357f0ce81b3ebaf85912edb47bcb71456111e3",
+    "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+    "url": "https://arxiv.org/abs/2612.00012",
+    "source": "arxiv",
+    "publishedAt": "2026-12-02T05:00:00.000Z",
+    "summary": [
+      "Roamer가 도시마다 다른 도로 ID 없이 도시 간 도로 경로를 복원하는 방법을 제안했다.",
+      "도로 속성·형상·회전 연결성을 인코딩하고, 관측 지점 사이의 지도 근거를 검색해 누락 도로와 이동 비율을 함께 추정한다.",
+      "6개 전이 방향과 3개 희소성 수준에서 정확도는 18.75~44.64% 높고 MAE는 23.73~51.83% 낮아졌다."
+    ],
+    "whyItMatters": "도시별 도로 ID에 묶인 모델을 쓰고 있다면 새 도시마다 출력 계층을 다시 만들 필요가 줄어든다.",
+    "tags": [
+      "AI/LLM",
+      "웹"
+    ]
+  },
+  {
+    "id": "7657371ea4fa0710b51af759365050d9bd24763d",
+    "title": "코드 기반 AI 일러스트레이션은 이미지 모델이 만든 이미지보다 더 유용함",
+    "url": "https://news.hada.io/topic?id=38246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-02T11:33:57.000Z",
+    "summary": [
+      "AI가 SVG나 HTML/CSS 코드로 일러스트를 만들면 이미지 모델 결과보다 후편집이 쉬워진다는 내용이다.",
+      "문구·글꼴·배치를 따로 고칠 수 있고, SVG는 Inkscape와 Illustrator에서 직접 편집할 수 있다.",
+      "카카포 보호 포스터 사례는 여러 차례 수정됐고, 발췌가 중간에 끊겨 구체적 비교 범위는 확인되지 않는다."
+    ],
+    "whyItMatters": "포스터나 설명용 도표처럼 나중에 손볼 작업은 생성 결과를 버리지 않고 코드와 Inkscape·Illustrator에서 바로 수정하게 된다.",
+    "tags": [
+      "AI/LLM",
+      "웹"
+    ]
+  },
+  {
+    "id": "cdc23243251ce7c3f860264c10406336590d6f4c",
+    "title": "Don't Trust People Who Talk Like This",
+    "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T12:37:23.000Z",
+    "summary": [
+      "David Ellison이 Warner Bros를 1110억 달러에 인수하고 Paramount와 합병을 추진한다.",
+      "Larry Ellison은 거래에 400억 달러를 개인 보증했고, David는 스트리밍과 수익성 중심의 구상을 말했다.",
+      "이 글은 그의 기업식 표현을 비판하지만, 합병의 세부 일정과 조건은 설명하지 않는다."
+    ],
+    "whyItMatters": "미디어 기업의 전략 발표를 들을 때 작품보다 규모와 수익성 지표를 먼저 보게 만든다.",
+    "tags": [
+      "업계"
+    ]
+  }
+]
