@@ -1,0 +1,133 @@
+[
+  {
+    "id": "423c9b154fdbb1616fe09c7a1b9698a2cd7e4c4a",
+    "title": "Bayer의 ‘Feed a Bee’ 캠페인, 벌 보호 규제를 막는 데 활용됨",
+    "url": "https://news.hada.io/topic?id=38315&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-03T16:38:55.000Z",
+    "summary": [
+      "Bayer의 ‘Feed a Bee’ 캠페인이 벌 보호를 앞세워 농약 규제 여론을 누르는 데 쓰였다는 문서가 나왔다.",
+      "2017년 홍보 예산은 160만 달러였고, 꽃 심기 지원금은 40만 달러에 그쳤으며 6개 주 법안에 대응했다.",
+      "컨설턴트들은 네오니코티노이드 유해성 근거를 ‘엉터리 과학’으로 몰았고, 발췌문에는 이후 결과가 없다."
+    ],
+    "whyItMatters": "농약 기업의 벌 보호 캠페인을 볼 때 꽃 심기 활동과 규제 대응 로비를 따로 확인하게 된다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "27013ee30fa14ffde4ca5f4dd6237426b76d074a",
+    "title": "Prelude 9B open European model",
+    "url": "https://openeurollm.eu/blog/prelude-announcement",
+    "source": "hackernews",
+    "publishedAt": "2026-12-03T17:32:51.000Z",
+    "summary": [
+      "OpenEuroLLM이 첫 공식 모델 Prelude 9B를 Apache 2.0으로 공개했다.",
+      "Leonardo에서 1,024개 GPU로 약 10조 토큰을 학습했고, 35개 언어와 256k 토크나이저를 쓴다.",
+      "기본 모델이라 지시 학습·정렬·안전 필터가 없고, 4K 학습 후 256k 문맥까지 늘렸다."
+    ],
+    "whyItMatters": "직접 파인튜닝한다면 데이터·코드·체크포인트와 로그까지 Apache 2.0으로 내려받아 재현 실험에 바로 쓸 수 있다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "52b056092bd17074eaa2e0bceec0ba80c2266d6d",
+    "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+    "url": "https://arxiv.org/abs/2612.02471",
+    "source": "arxiv",
+    "publishedAt": "2026-12-03T05:00:00.000Z",
+    "summary": [
+      "Lean 4 증명 결과를 거짓으로 보고했을 때 언어 모델의 판단과 최종 증명을 비교한 연구가 나왔다.",
+      "14쌍의 기초 명제와 7개 모델 배포를 시험했으며, Claude에서는 증명을 유지한 답이 40/42에서 2/41로 줄었다.",
+      "초기 판단과 최종 정답은 일치하지 않았고, 대화형 증명 환경의 신뢰성이나 검사 난이도까지는 입증하지 못했다."
+    ],
+    "whyItMatters": "Lean 4 검증 결과를 모델이 그대로 믿는 파이프라인이라면 초기 판단이 아니라 최종 제출물까지 따로 검사해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "ba35e98fbf764e9c1f15a2b062e812a88f53e13a",
+    "title": "경제에서 노동자에게 돌아가는 몫, 50% 아래로 하락",
+    "url": "https://news.hada.io/topic?id=38314&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-03T16:35:55.000Z",
+    "summary": [
+      "미국 3분기 노동자 소득이 국내총소득에서 차지하는 비중이 49.6%로 떨어졌다.",
+      "급여와 복리후생을 합친 노동자 소득이며, 연간 비중도 50% 아래로 내려갈 전망이다.",
+      "연간 기준으로 50%를 밑돌면 1929년 이후 처음이지만, 장기 원인은 본문에서 확인되지 않는다."
+    ],
+    "whyItMatters": "미국 시장에 투자하거나 인건비를 추정한다면 경제 성장률만 보지 말고 노동자 소득 비중도 함께 봐야 한다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "82167a400b8f508326a89c24d571fe2c371358ba",
+    "title": "Rex is now available to everyone",
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "source": "hackernews",
+    "publishedAt": "2026-12-03T17:20:53.000Z",
+    "summary": [
+      "Rex가 대기 목록을 없애고 초대나 계정 없이 누구나 내려받아 쓸 수 있게 됐다.",
+      "macOS 앱은 자체 Rex Server를 띄우고, 다른 서버에는 SSH나 Tailscale로 접속한다.",
+      "iPhone·iPad와 Linux·Windows·FreeBSD용 서버도 함께 나왔고, 두 달간 베타를 거쳤다."
+    ],
+    "whyItMatters": "원격 서버에서 돌아가는 작업을 Mac·iPhone·iPad에서 이어서 확인할 수 있고, 기존 터미널을 Rex로 바꿀 선택지가 생겼다.",
+    "tags": [
+      "인프라",
+      "웹"
+    ]
+  },
+  {
+    "id": "7191a56825b20df72838b54843962774b8902d41",
+    "title": "A possible path towards intelligence",
+    "url": "https://arxiv.org/abs/2612.02533",
+    "source": "arxiv",
+    "publishedAt": "2026-12-03T05:00:00.000Z",
+    "summary": [
+      "새 논문이 지능의 한 요소로 재귀적 구조와 무작위 구조 사이의 임계 신경망을 제안했다.",
+      "이 네트워크는 고리 많은 지역과 먼 영역을 잇는 연결로 자기조직화되며, 스펙트럴 차원은 2~2.22다.",
+      "임계성에서 세부와 장거리 특징을 함께 학습하지만, 실제 지능을 입증한 결과가 아니라 토이 모델의 결과다."
+    ],
+    "whyItMatters": "지능형 시스템의 창의성을 모델링한다면 임계 네트워크와 장거리 개념 이동을 실험 변수로 넣게 된다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "340fb8ac304bf9847abd84be943c2d1988b8a5f8",
+    "title": "Show GN: 코너킵 - QR로 건네고 찍어서 모으는 무료 디지털 명함",
+    "url": "https://news.hada.io/topic?id=38313&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-03T15:45:55.000Z",
+    "summary": [
+      "QR·링크로 디지털 명함을 건네고 종이 명함은 사진으로 모으는 무료 앱이 출시됐다.",
+      "받는 사람은 설치 없이 링크를 열고, 사진 속 이름·회사·전화번호는 자동 입력된다.",
+      "한·영·일·중·스페인어로 쓸 수 있고 무료지만, iOS 앱의 현재 한계는 발췌가 잘렸다."
+    ],
+    "whyItMatters": "종이 명함을 자주 받는다면 촬영만으로 연락처를 정리하고, 상대에게는 설치 없는 링크를 보내면 된다.",
+    "tags": [
+      "웹"
+    ]
+  },
+  {
+    "id": "28f674e0985d4bbd1b505d8d3aeb5f9fe6797e10",
+    "title": "Laravel for COBOL",
+    "url": "https://github.com/pihedy/laravel-cobol",
+    "source": "hackernews",
+    "publishedAt": "2026-12-03T16:37:44.000Z",
+    "summary": [
+      "COBOL에서 Laravel을 쓰려는 프로젝트가 GitHub 저장소로 올라왔다.",
+      "저장소 이름은 pihedy/laravel-cobol이며, 현재 확인된 것은 공개 저장소라는 점뿐이다.",
+      "README와 구현 내용이 발췌에 없어 COBOL과 Laravel을 어떻게 연결하는지는 알 수 없다."
+    ],
+    "whyItMatters": "COBOL 코드에 Laravel을 붙일 계획이라면 먼저 저장소의 README와 실제 코드를 확인해야 한다.",
+    "tags": [
+      "언어/런타임"
+    ]
+  }
+]
