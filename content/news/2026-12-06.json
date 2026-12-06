@@ -1,0 +1,112 @@
+[
+  {
+    "id": "3c6c15d8692ebe31d34b9fce2bfcd09faa6def79",
+    "title": "P-256은 아마도 안전하지 않을 것이다",
+    "url": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-06T01:33:31.000Z",
+    "summary": [
+      "P-256의 보안 강도가 기대한 128비트보다 낮을 가능성이 제기됐지만, 공개 근거는 없다.",
+      "현재 근거는 암시와 간접 전언뿐이며, AI를 활용한 고전적 공격 우려도 함께 커지고 있다.",
+      "양자컴퓨터 공격과 실제 키 탈취의 비용·조건, Curve25519 영향 여부는 아직 알려지지 않았다."
+    ],
+    "whyItMatters": "P-256을 쓰는 시스템은 키 탈취가 임박했다고 보지 말고, 새 설계에서 교체 경로와 암호 민첩성을 확보해야 한다.",
+    "tags": [
+      "보안"
+    ]
+  },
+  {
+    "id": "fdc93f0e96f0fdc3b0652401f866180519db6428",
+    "title": "RSS Still Works",
+    "url": "https://toolbox.rss.here.now/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T21:37:19.000Z",
+    "summary": [
+      "RSS 리더와 피드 도구를 모은 ‘RSS Universe’ 디렉터리가 업데이트됐다.",
+      "리더·생성·모니터링·검색 등 14개 범주에서 152개 앱과 도구를 정리했고, 링크는 모두 현재 작동한다.",
+      "2026년 12월 5일 업데이트에는 Lede가 새로 들어갔고, 순위표가 아닌 독립 운영 목록이다."
+    ],
+    "whyItMatters": "RSS 기반 모니터링을 만들고 있다면 14개 범주에서 도구와 표준을 한 번에 비교할 수 있다.",
+    "tags": [
+      "웹"
+    ]
+  },
+  {
+    "id": "322350ab70110f317b2b923e367a181ccaa2db33",
+    "title": "기업을 위한 코딩 에이전트 보안 가이드",
+    "url": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-06T01:10:02.000Z",
+    "summary": [
+      "기업용 코딩 에이전트 보안 가이드는 모델 판단만 믿지 말고 여러 방어층을 겹치라고 정리했다.",
+      "실행 전 검사·샌드박스·중앙 정책을 함께 쓰고, 작업별 최소 권한과 짧은 수명 자격 증명을 적용한다.",
+      "Claude Code의 세부 설정과 클라우드 환경의 적용 방식은 발췌만으로 확인되지 않는다."
+    ],
+    "whyItMatters": "코딩 에이전트를 도입한다면 개발자 전체 권한을 넘기지 말고 격리·허용 목록·짧은 자격 증명을 기본값으로 묶어야 한다.",
+    "tags": [
+      "보안",
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "4c91788c8451bda114282461360f78cc82c29f8e",
+    "title": "OpenBridge, a modern standard for industrial UIs",
+    "url": "https://www.openbridge.no",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T21:31:51.000Z",
+    "summary": [
+      "OpenBridge가 해양·산업 현장용 오픈소스 UI 디자인 시스템을 내놨다.",
+      "Figma 디자인 도구와 Web Components, 코드 라이브러리, 전용 아이콘으로 구성됐다.",
+      "2017년부터 노르웨이 연구위원회와 EU의 연구 프로젝트를 거쳐 발전해 온 시스템이다."
+    ],
+    "whyItMatters": "산업용 HMI를 새로 만들고 있다면 설계와 구현을 같은 기준으로 맞출 출발점이 생긴다.",
+    "tags": [
+      "웹",
+      "업계"
+    ]
+  },
+  {
+    "id": "872b480eb554322bb06e253be31ae447641dfce0",
+    "title": "왜 모든 것이 Rust로 옮겨가고 있을까?",
+    "url": "https://news.hada.io/topic?id=38440&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-06T00:50:02.000Z",
+    "summary": [
+      "Rust 확산은 개발자의 전면 전향보다 기존 코드를 다루는 도구 교체로 진행된다는 분석이 나왔다.",
+      "코딩 에이전트는 낯선 언어의 진입 부담을 낮추고, Laravel Rust는 기존 PHP를 대체하지 않는 별도 베타 프로젝트다.",
+      "도구의 속도와 검증 능력은 중요하지만, 모든 애플리케이션을 Rust로 다시 쓸 이유는 없다는 한계가 남는다."
+    ],
+    "whyItMatters": "기존 PHP 서비스를 곧바로 Rust로 다시 쓰기보다, 새 도구와 일부 구성 요소부터 바꿀지 판단하게 된다.",
+    "tags": [
+      "언어/런타임",
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "94cee7c0585cfb9d5cb4f103e0e5fcb910a287f6",
+    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T21:20:56.000Z",
+    "summary": [],
+    "whyItMatters": "",
+    "tags": []
+  },
+  {
+    "id": "6ed272bbe881ae0dc69bd50a60632b423cc47d89",
+    "title": "RSS는 여전히 잘 작동한다",
+    "url": "https://news.hada.io/topic?id=38438&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-06T00:44:09.000Z",
+    "summary": [
+      "RSS 생태계가 여전히 유지되며, 호스팅형 리더와 자체 호스팅 서버가 함께 쓰인다.",
+      "RSSHub와 RSS-Bridge로 없는 피드를 만들고, AI 요약·중복 기사 통합·규칙 기반 필터링도 쓸 수 있다.",
+      "Google Reader/Fever 호환 API도 언급되지만, 발췌가 잘려 세부 동작은 확인되지 않는다."
+    ],
+    "whyItMatters": "RSS를 직접 운영하거나 읽기 도구를 고를 때, 피드 생성·필터링·자동화를 한 생태계 안에서 조합할 수 있다.",
+    "tags": [
+      "웹",
+      "AI/LLM"
+    ]
+  }
+]
