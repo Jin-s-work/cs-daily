@@ -1,0 +1,127 @@
+[
+  {
+    "id": "bc0b0e191ec4a83c1c1141e4afb12b5493a022d5",
+    "title": "Zig, C, Rust, Go: 어떤 작업에 어떤 언어를 쓸까",
+    "url": "https://news.hada.io/topic?id=38653&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-09T05:02:15.000Z",
+    "summary": [
+      "Zig를 자주 써도 C·Rust·Go를 작업 조건에 따라 고르는 기준을 정리했다.",
+      "C는 기존 C 코드나 C 컴파일러만 있는 하드웨어에, Rust는 메모리 버그가 보안 문제가 될 때 고른다.",
+      "Go는 네트워크 서비스와 복잡한 작업에 쓰인다는 내용이지만, 발췌가 끝나 세부 기준은 확인되지 않는다."
+    ],
+    "whyItMatters": "언어를 새로 고를 때 팀의 기존 코드와 하드웨어, 입력 신뢰도부터 확인하게 된다.",
+    "tags": [
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "c6fc9559d3306599fa4751e9a110feb2e485ab29",
+    "title": "Anneal – Formal verification for Rust programs in Lean 4",
+    "url": "https://github.com/google/anneal",
+    "source": "hackernews",
+    "publishedAt": "2026-12-09T03:30:24.000Z",
+    "summary": [
+      "Google이 Rust 프로그램을 Lean 4에서 검증하는 Anneal 저장소를 올렸다.",
+      "Anneal은 Rust 코드의 동작을 Lean 4의 형식 증명으로 확인하는 방식이다.",
+      "발췌에는 저장소 제목과 링크만 있어 검증 절차와 지원 범위는 확인되지 않는다."
+    ],
+    "whyItMatters": "Rust 코드의 형식 검증을 도입하려면 Anneal이 Lean 4에서 어떤 증명을 요구하는지부터 봐야 한다.",
+    "tags": [
+      "언어/런타임",
+      "보안"
+    ]
+  },
+  {
+    "id": "610b0155c102a751324ebd01a9a6fb4324ec8f73",
+    "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+    "url": "https://arxiv.org/abs/2612.11759",
+    "source": "arxiv",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "summary": [
+      "의료용 LLM 5종을 임상 안전성·공감·아첨 성향으로 비교한 평가 논문이 나왔다.",
+      "500개 신체·정신건강 질문에서 ChatGPT-5.5와 Gemini 3.5가 약 97%, 95% 통과율을 기록했다.",
+      "소형 일반 모델은 치명적 위반이 최대 5.6%, 아첨 응답이 최대 8.4%였고, 전문 모델은 정신건강에서 하락했다."
+    ],
+    "whyItMatters": "의료 챗봇을 만들고 있다면 일반적인 정확도 점수만 보지 말고 임상 안전성과 거절 응답의 공감도를 따로 평가해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "보안"
+    ]
+  },
+  {
+    "id": "14648d23d90260fbbb4d9c82e9f5512323d13b01",
+    "title": "GameStop, 매입가보다 낮은 가격에 비트코인 포지션 전량 정리",
+    "url": "https://news.hada.io/topic?id=38652&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-09T04:32:51.000Z",
+    "summary": [
+      "GameStop이 2026년 8~10월 분기에 비트코인 포지션을 전량 정리했다.",
+      "약 3,858개를 평균 8만 5,200달러에 팔았고, 약 864개는 현금 없이 옵션 결제에 넘겼다.",
+      "옵션 계약 손실과 디지털 자산 이익은 따로 기록돼 전체 투자 수익률은 아직 확정되지 않았다."
+    ],
+    "whyItMatters": "비트코인을 재무자산으로 들고 있다면 매각가뿐 아니라 옵션 결제분과 회계 손실까지 따로 봐야 한다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "8952831a2600dbc8448a9125d86c7b2d5838a0d8",
+    "title": "GameStop exits its entire Bitcoin position at below purchase price",
+    "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+    "source": "hackernews",
+    "publishedAt": "2026-12-09T00:32:14.000Z",
+    "summary": [
+      "GameStop이 보유하던 Bitcoin 전량을 매입가보다 낮은 가격에 매각했다.",
+      "매각 가격은 매입가보다 거의 20% 낮았지만, 매도 시점과 보유 규모는 확인되지 않는다.",
+      "발췌에는 매각 배경과 실제 손실액, 회사의 후속 계획이 담겨 있지 않다."
+    ],
+    "whyItMatters": "Bitcoin을 회사 자산으로 보유하고 있다면 가격 변동뿐 아니라 매각 전략까지 다시 계산해야 한다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "397b93882283babd88256461639e2b4150b74371",
+    "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+    "url": "https://arxiv.org/abs/2612.11765",
+    "source": "arxiv",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "summary": [
+      "한 연구가 로컬 LLM 에이전트로 9상태 FSM의 RTL을 고쳐 배치배선 타이밍을 줄인 결과를 조사했다.",
+      "6회 실행에서 3개 후보의 setup WNS가 -0.1601ns에서 -0.0659ns까지 나아졌다.",
+      "타이밍을 닫은 후보는 없었고, 4회는 인터페이스 오류로 중단됐다; post-route 피드백 효과는 검증되지 않았다."
+    ],
+    "whyItMatters": "같은 방식으로 RTL을 자동 수정하려면, 측정값이 실제 에이전트 입력에 들어가는지와 인터페이스 실패를 먼저 점검해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "인프라"
+    ]
+  },
+  {
+    "id": "30ae6e125a73995c8f1b8576c79804af40c89eae",
+    "title": "Ask GN: ai 사용하실 때(특히 코딩 특화 모델) 가이드를 어떻게, 얼마나 활용하시는지 궁금합니다.",
+    "url": "https://news.hada.io/topic?id=38651&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-09T04:09:10.000Z",
+    "summary": [
+      "Claude Code를 쓰며 코딩 특화 AI 모델의 가이드를 어떻게 운용할지 묻는 글이 올라왔다.",
+      "규칙을 빡빡하게 걸어 예측 가능성을 높일지, 자유롭게 실행시킨 뒤 결과를 반복 조정할지 비교한다.",
+      "토큰 비용이 걸림돌로 언급됐고, 질문자가 어느 방식을 택했는지는 본문에서 확인되지 않는다."
+    ],
+    "whyItMatters": "Claude Code를 쓰고 있다면 규칙을 먼저 조일지 결과를 고치며 반복할지 토큰 비용까지 따져 작업 흐름을 정해야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "822d43672cad8f7e01e262c386b7e998312dbf7e",
+    "title": "After the Lead Detonation in Iowa",
+    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+    "source": "hackernews",
+    "publishedAt": "2026-12-08T20:58:32.000Z",
+    "summary": [],
+    "whyItMatters": "",
+    "tags": []
+  }
+]
