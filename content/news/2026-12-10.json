@@ -1,0 +1,127 @@
+[
+  {
+    "id": "b5d2bb5997e56bba5bc72b575bf8e75e0c8bfe29",
+    "title": "결국 지능 폭발은 2027년에 일어날 것으로 보임",
+    "url": "https://news.hada.io/topic?id=38731&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-10T09:39:51.000Z",
+    "summary": [
+      "AI Futures 연구진이 초인적 AI 연구자(SAR)의 등장 시점을 2027년으로 앞당겨 예측했다.",
+      "근거는 Anthropic의 AI 연구개발 진전이 과거보다 약 2배 빨라졌고, AI 기여분을 1.7배로 본 추정이다.",
+      "감속이 없다는 조건부 전망이고, 다른 외삽 모델은 2027년부터 2028년 중반을 가리킨다."
+    ],
+    "whyItMatters": "AI 연구 자동화에 투자하고 있다면 2027년을 기준으로 계획을 다시 짜되, 이 예측의 조건부터 확인해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "823d6b6e06234f6c1e12d2ee2e5e020148627471",
+    "title": "Run iOS 27 as an App on Android",
+    "url": "https://github.com/tiann/iDroid",
+    "source": "hackernews",
+    "publishedAt": "2026-12-10T04:39:10.000Z",
+    "summary": [
+      "GitHub에 Android에서 iOS 27을 앱처럼 실행하는 iDroid 프로젝트가 올라왔다.",
+      "저장소 설명은 앱을 열면 iOS 환경으로 들어간다고 적었지만, 구현 방식은 본문에서 확인되지 않는다.",
+      "발췌에는 설치 조건과 호환 기기, iOS 기능 범위가 없어 실제 실행 가능 여부는 아직 알 수 없다."
+    ],
+    "whyItMatters": "Android에서 iOS 27을 돌리려는 작업이라면 저장소의 실행 조건과 실제 동작 여부를 먼저 확인해야 한다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "d8f8da51adca3f1d2a9eec25a213bbda161a314a",
+    "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+    "url": "https://arxiv.org/abs/2612.13797",
+    "source": "arxiv",
+    "publishedAt": "2026-12-10T05:00:00.000Z",
+    "summary": [
+      "NeuralSound와 Moises를 MUSDB18-HQ 50곡으로 통제 비교한 결과가 나왔다.",
+      "NeuralSound는 보컬과 반주 SI-SDR 중앙값에서 각각 0.51dB와 0.96dB 앞섰다.",
+      "지각적 우월성은 검증되지 않았고, 일부 보컬 트랙은 Moises가 최대 6.4dB 앞섰다."
+    ],
+    "whyItMatters": "두 줄기 분리 서비스를 고를 때 NeuralSound를 우선 시험하되, 트랙별 청취 검증은 남겨야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "c90ed1331ec0067eeb69dfa076c2df4f1931f1c7",
+    "title": "Neovim 0.13: 다중 커서, Remote-SSH, vim.async",
+    "url": "https://news.hada.io/topic?id=38728&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-10T09:03:11.000Z",
+    "summary": [
+      "Neovim 0.13이 다중 커서와 인스턴스 연결, 구조화된 비동기 실행을 편집기에 넣었다.",
+      ":connect는 Nvim과 Remote-SSH 호스트를 찾고, vim.async는 Lua 코루틴으로 취소와 오류를 다룬다.",
+      "발췌가 중간에 끊겨 다중 커서의 전체 동작과 호환성, 세부 변경 사항은 확인되지 않는다."
+    ],
+    "whyItMatters": "플러그인 개발자는 비동기 작업 취소와 다중 위치 편집을 새 API로 옮길지 판단해야 한다.",
+    "tags": [
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "1eeca6e0621d7e85e9deaed34c40a9b34d51cbbd",
+    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "source": "hackernews",
+    "publishedAt": "2026-12-10T04:24:35.000Z",
+    "summary": [],
+    "whyItMatters": "",
+    "tags": []
+  },
+  {
+    "id": "7af97cd9fa28c265d2f3232236cacab413157584",
+    "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+    "url": "https://arxiv.org/abs/2612.13798",
+    "source": "arxiv",
+    "publishedAt": "2026-12-10T05:00:00.000Z",
+    "summary": [
+      "연구 논문 이해를 독자의 지식 추정과 의사결정 문제로 모델링하고 조건부 한계를 정리했다.",
+      "질문 10개 뒤 각 단위를 가르치거나 건너뛰며, 모델이 맞으면 튜터 대비 시간 절약의 약 70%를 냈다.",
+      "독자 모델이 어긋나면 약 15%였고, 실제 독자 실험이나 구현은 아직 없다."
+    ],
+    "whyItMatters": "연구 읽기 도구를 만든다면 독자 상태를 맞히는 평가와 지연된 무보조 과제를 함께 넣어야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "19182a649710b4b720eabb20281772a8972893da",
+    "title": "Android에서 iOS 27을 앱으로 실행하기",
+    "url": "https://news.hada.io/topic?id=38727&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-10T08:31:50.000Z",
+    "summary": [
+      "iDroid가 Android 앱 안에서 iOS 27 펌웨어의 사용자 공간과 홈 화면을 실행한다.",
+      "루팅 없이 arm64에서 코드를 직접 실행하고, ikernel이 XNU 커널 대신 시스템 호출과 Mach IPC를 처리한다.",
+      "개발 중인 프로젝트이며, 호환되는 GPU가 없으면 CPU 렌더링으로 전환하고 최소 메모리 8GB가 필요하다."
+    ],
+    "whyItMatters": "Android에서 iOS 실행 환경을 시험하려는 개발자는 루팅 없이 동작 범위를 확인할 수 있지만 아직 개발 중이라 실험용으로 봐야 한다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "e48dacd50913994f1ae318a049d24149d3f12e22",
+    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "source": "hackernews",
+    "publishedAt": "2026-12-10T02:39:35.000Z",
+    "summary": [
+      "Meta가 다섯 뇌 신호 장치를 한 모델로 다루는 Universal Brain Model을 공개했다.",
+      "모델은 EEG, MEG, iEEG, fMRI, fNIRS를 하나의 encoder로 묶었고, 학습 데이터는 113k시간이다.",
+      "저장소 발췌만으로는 모델 구조와 라이선스, 재현 방법을 구체적으로 확인할 수 없다."
+    ],
+    "whyItMatters": "뇌 신호별로 따로 모델을 만들고 있다면, 다섯 입력을 한 encoder로 처리하는 설계를 비교 대상으로 삼게 된다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  }
+]
