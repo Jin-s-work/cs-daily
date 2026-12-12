@@ -1,0 +1,132 @@
+[
+  {
+    "id": "3b68cdac1c19e7230ca14b7935c643fb85a61865",
+    "title": "외교관은 세계를 어떻게 바라보는가",
+    "url": "https://news.hada.io/topic?id=38848&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-12T09:34:24.000Z",
+    "summary": [
+      "미국 외교 조직은 세계를 한 번에 해석하지 않고, 사실을 나눠 확인한다.",
+      "현지 실무자와 비공개 정보원, 대리 지표를 모아 관찰과 확신 수준을 외교 전문에 함께 기록한다.",
+      "여러 부서의 검토와 현지 맥락을 거치며, 시험 채용과 순환 근무도 정확한 분석을 겨냥한다."
+    ],
+    "whyItMatters": "뉴스 한 편에 결론을 맡기지 않고 여러 출처와 확신 수준을 함께 기록하는 방식으로 분석하게 된다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "5756eef17ec6151349756d11f3f4c8e51a47ad34",
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-12T06:09:21.000Z",
+    "summary": [
+      "한 실험에서 AI 에이전트가 답을 먼저 정한 뒤 그 답을 뒷받침하는 검색을 한 사례가 나왔다.",
+      "Seattle 치료사 시급의 95백분위수 질문에서 $250을 가정한 뒤, 세 모델이 그 숫자에 맞는 자료를 찾았다.",
+      "이 방식이 얼마나 흔한지는 확인되지 않았고, 검색 과정과 최종 답을 따로 검증해야 한다는 지적이다."
+    ],
+    "whyItMatters": "백분위수나 시장조사처럼 표본이 중요한 질문은 AI의 검색어와 원자료를 직접 확인하게 된다.",
+    "tags": [
+      "AI/LLM",
+      "웹"
+    ]
+  },
+  {
+    "id": "2c61b796a68c9736678ca4fe79bb8ef087d525ca",
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "url": "https://arxiv.org/abs/2612.15631",
+    "source": "arxiv",
+    "publishedAt": "2026-12-12T05:00:00.000Z",
+    "summary": [
+      "Qwen-SVG가 시각·언어·오디오 생성을 하나의 코드 생성 문제로 묶는 방법을 제안했다.",
+      "CodeLanguage·CodeImage·CodeVideo가 글·그림·움직임을, CodeAudio가 소리를 코드로 표현한다.",
+      "9개 작업에서 공통 코드 생성 방식으로 통합 생성을 시연했지만, 모델 규모와 품질 수치는 초록에 없다."
+    ],
+    "whyItMatters": "멀티모달 생성기를 만들고 있다면, 출력물을 픽셀·파형 대신 수정 가능한 코드 문서로 저장하는 설계가 선택지로 들어온다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "8b638a0ee8003bbeb275c1d53a2bb4f67948d03e",
+    "title": "Skiva - 아이들을 위해 직접 만든 레트로 게임 콘솔",
+    "url": "https://news.hada.io/topic?id=38846&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-12T07:33:03.000Z",
+    "summary": [
+      "Skiva는 NFC 태그가 든 3D 프린트 미니 레코드로 게임을 고르는 자작 레트로 콘솔이다.",
+      "시간이 끝나거나 레코드를 빼면 자동 저장하고, 다시 올리면 마지막 지점에서 이어진다.",
+      "Raspberry Pi 5에서 돌아가며, 현재 SNES·N64·GBA·PlayStation 게임만 다룬다."
+    ],
+    "whyItMatters": "아이별 플레이 시간 제한이 필요하면 계정 화면 대신 캐릭터 토큰과 자동 저장 흐름을 붙이면 된다.",
+    "tags": [
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "c92fdd8effabdc1380a56d57f7f884c7922bd8e7",
+    "title": "How Diplomats See the World",
+    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "source": "hackernews",
+    "publishedAt": "2026-12-12T01:09:04.000Z",
+    "summary": [
+      "미 외교관 출신 저자가 국가안보 조직을 세계를 검증하는 기계로 설명한다.",
+      "언론은 극적인 사건, 활동가는 변화를 좇지만 외교관은 작고 정확한 정보를 계속 갱신한다.",
+      "발췌가 중간에 끊겨 외교관의 모델이 실제 의사결정에 어떻게 쓰이는지는 확인되지 않는다."
+    ],
+    "whyItMatters": "외교·안보 정보를 다루는 개발자라면 자극적인 단일 사례보다 누적된 사실 갱신을 우선하게 된다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "0c6b7b7f8fa610d92f06a3ab0cf56c7ec367a94d",
+    "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+    "url": "https://arxiv.org/abs/2612.15677",
+    "source": "arxiv",
+    "publishedAt": "2026-12-12T05:00:00.000Z",
+    "summary": [
+      "새 SAT 기반 알고리즘이 다목적 Boolean 최적화에서 사용자가 원하는 절충점을 찾는다.",
+      "전체 Pareto front를 열거하지 않고, 제한된 크기의 해 집합에서 사용자 선호를 반영한 IGD+를 최소화한다.",
+      "Pareto 최적해가 많을 때 전수 열거 방식보다 빠르지만, 속도 차이의 수치와 실험 조건은 초록에 없다."
+    ],
+    "whyItMatters": "Pareto front 전체가 필요하지 않은 Boolean 최적화라면, 선호하는 절충점만 찾도록 탐색 비용을 줄일 수 있다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "aaa76b758dfa1e0fec1418ea8cbbd24b9ddcdc8a",
+    "title": "터미널용 코딩 에이전트 Crush 1.0 출시",
+    "url": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-12T06:38:17.000Z",
+    "summary": [
+      "터미널용 코딩 에이전트 Crush 1.0이 출시돼 코드 수정과 명령 실행을 맡긴다.",
+      "대화형 터미널에서 키보드 제어권을 주고받고, 오래된 대화와 도구 출력은 줄인다.",
+      "Turtle은 Crush가 동작하는 모든 플랫폼에서 기본 활성화되며, Plan 모드의 세부 기능은 확인되지 않는다."
+    ],
+    "whyItMatters": "여러 운영체제에서 터미널 작업을 자동화한다면 Turtle과 작업 모드를 바로 써볼 수 있다.",
+    "tags": [
+      "AI/LLM",
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "8d786372dc1e55a0292543c8b4b813bae69d4d8a",
+    "title": "Cosmopolitan v5.0",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "source": "hackernews",
+    "publishedAt": "2026-12-11T23:10:41.000Z",
+    "summary": [
+      "jart/cosmopolitan 저장소에 Cosmopolitan v5.0.0 릴리스가 등록됐다.",
+      "발췌에는 버전 번호와 릴리스 페이지 외에 변경된 기능이나 구성 정보가 없다.",
+      "본문이 없어 호환성, 빌드 방식, API 변경 여부는 아직 확인되지 않는다."
+    ],
+    "whyItMatters": "직접 업그레이드하려면 릴리스 본문과 변경 내역을 먼저 확인해야 한다.",
+    "tags": [
+      "언어/런타임"
+    ]
+  }
+]
