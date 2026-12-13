@@ -1,0 +1,119 @@
+[
+  {
+    "id": "d51fb479116ceda5247aabf1c9048627243a8b7f",
+    "title": "Seagate, 내년 HDD 생산분 전량 판매하고 추가 물량 가격 올려 수요 시험 중",
+    "url": "https://news.hada.io/topic?id=38898&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-13T07:32:37.000Z",
+    "summary": [
+      "Seagate가 내년 생산 예정인 HDD 전량을 고객과 공급량·납품 일정·가격까지 확정했다.",
+      "추가 물량은 가격을 올려 팔고 있고, 공급 부족은 14분기째 이어졌다. 매출총이익률은 약 20%에서 60%로 올랐다.",
+      "HAMR과 제조 효율 개선으로 향후 2~3년 엑사바이트 출하량은 연 20%대 중반 증가할 전망이다."
+    ],
+    "whyItMatters": "HDD를 대량 구매하거나 저장장치 비용을 잡고 있다면, 내년 물량과 가격을 미리 확정해야 한다.",
+    "tags": [
+      "인프라",
+      "업계"
+    ]
+  },
+  {
+    "id": "f44c2232bc72c4ec72cb1bc5bb780521ba65ece3",
+    "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+    "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+    "source": "hackernews",
+    "publishedAt": "2026-12-13T01:05:38.000Z",
+    "summary": [
+      "Seagate가 내년 HDD 물량을 모두 팔았고, 가격 인상을 계속하고 있다.",
+      "가격을 올려 수요의 한계를 시험했지만, 아직 가격 상한선에 닿지 않았다.",
+      "HDD 공급 부족은 14분기째 이어졌고, 마진은 20%에서 60%로 뛰었다."
+    ],
+    "whyItMatters": "스토리지 구매나 증설을 앞뒀다면 HDD 가격과 조달 기간이 더 길어질 수 있어 예산과 발주 시점을 다시 잡아야 한다.",
+    "tags": [
+      "인프라",
+      "업계"
+    ]
+  },
+  {
+    "id": "032f3f1eb9ed65cc18f01869e2e6b9288fe1e6f0",
+    "title": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
+    "url": "https://news.hada.io/topic?id=38895&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-13T06:32:29.000Z",
+    "summary": [
+      "Claude Code와 Codex가 반복적인 UI 수정 요청을 읽고 재사용하도록 만든 무료 디자인 스킬이 나왔다.",
+      "사용자가 찾을 정보를 먼저 파악하고 기존 기능을 유지한 채 최소 변경으로 화면을 고치며, 릴리스 상태와 담당자도 드러낸다.",
+      "별도 설치 없이 쓸 수 있고 초대 전 편집 권한 확인에도 쓰이지만, 전체 구현 방식은 발췌만으로 알 수 없다."
+    ],
+    "whyItMatters": "Claude Code나 Codex로 UI를 다듬는다면 반복 지시를 스킬 파일 하나로 줄이고 같은 기준을 재사용할 수 있다.",
+    "tags": [
+      "AI/LLM",
+      "웹"
+    ]
+  },
+  {
+    "id": "9bc498fc8cc77c36f6e1e21f6543c49079ec089e",
+    "title": "Installing PWA just became way easier",
+    "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-13T00:21:40.000Z",
+    "summary": [
+      "Microsoft가 Chromium 기반 브라우저에 Web Install API를 넣어 PWA 설치를 단순화했다.",
+      "Edge와 다른 Chromium 기반 브라우저에서 웹 앱을 기기에 독립 앱처럼 설치할 수 있다.",
+      "개발자가 사용자를 만나는 경로도 늘지만, 브라우저별 세부 동작과 조건은 발췌만으로 확인되지 않는다."
+    ],
+    "whyItMatters": "PWA 설치 흐름을 직접 설계한다면 Web Install API를 기준으로 사용자 안내와 설치 UI를 다시 짜야 한다.",
+    "tags": [
+      "웹"
+    ]
+  },
+  {
+    "id": "ae1167caa962b72f91da05b32bdb443fa8d82ed2",
+    "title": "Show GN: a'log(에이로그) - 정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그 서비스",
+    "url": "https://news.hada.io/topic?id=38893&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-13T04:55:17.000Z",
+    "summary": [
+      "정리되지 않은 생각을 AI가 다듬어 게시하는 텍스트 기반 블로그 ‘a'log’가 나왔다.",
+      "글쓰기에 지친 사용자가 초안을 남기면, 정제된 글로 정리해 공유하는 흐름을 겨냥한다.",
+      "AI가 어떤 모델과 방식으로 글을 다듬는지, 서비스의 구체적인 기능은 본문만으로 확인되지 않는다."
+    ],
+    "whyItMatters": "글을 쓰고 싶지만 다듬는 데 지쳤다면, 초안 작성부터 게시까지의 부담을 줄이는 선택지가 생긴다.",
+    "tags": [
+      "AI/LLM",
+      "웹"
+    ]
+  },
+  {
+    "id": "9bb58167b7f28530ef91004df65cba85f49a9533",
+    "title": "The extended Riemann hypothesis",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-12T22:48:46.000Z",
+    "summary": [
+      "OpenAI/math의 확장 리만 가설 증명 코드 검증에서 모든 검사가 통과했다.",
+      "Lean v4.34.1과 Mathlib에서 1,081개 모듈, 199,784줄을 샌드박스 빌드해 210초 만에 끝났다.",
+      "다만 검증 대상은 OpenAI challenge 파일의 명제라서, 논문 내용과 같은지는 이번 검사로 확정되지 않는다."
+    ],
+    "whyItMatters": "Lean으로 형식화된 증명을 재현하려면 저장소와 버전을 고정해 같은 샌드박스 검사를 돌리면 된다.",
+    "tags": [
+      "AI/LLM",
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "b1eaf4259787f6fa816c2888d31719c42dfc3d26",
+    "title": "고양이 쓰다듬기 시뮬레이터",
+    "url": "https://news.hada.io/topic?id=38891&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-13T04:31:08.000Z",
+    "summary": [
+      "고양이의 머리와 등을 마우스로 쓰다듬는 시뮬레이터가 소개됐고, 꼬리 움직임도 구현됐다.",
+      "꼬리에서 바깥쪽으로 쓸면 꼬리가 늘어나고, 왼쪽으로 돌아오면 등 쓰다듬기로 바뀌며 스페이스 키와 T 키도 쓸 수 있다.",
+      "발췌에는 실행 환경이나 구현 방식, 추가 기능에 대한 구체적인 설명이 없다."
+    ],
+    "whyItMatters": "고양이와의 입력 상호작용을 가볍게 시험하려면 마우스와 키보드 조작만 기억하면 된다.",
+    "tags": [
+      "웹"
+    ]
+  }
+]
