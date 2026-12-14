@@ -1,0 +1,128 @@
+[
+  {
+    "id": "38cf659b120f1c332d850702cd5246ca4103184a",
+    "title": "Show GN: GridNib - SQL 조회 결과에서 셀을 고치고 커밋 전에 변경을 검토하는 에디터",
+    "url": "https://news.hada.io/topic?id=38975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-14T07:43:06.000Z",
+    "summary": [
+      "GridNib이 SQL 조회 결과를 셀 편집하고 커밋 전 변경을 검토하는 DB 에디터로 소개됐다.",
+      "셀을 더블클릭해 값을 고치고, 바뀐 행과 값을 확인한 뒤 커밋하거나 롤백할 수 있다.",
+      "PostgreSQL·MySQL·SQLite 등 17개 SQL 엔진에 연결하고, 연결 개수 제한도 없다."
+    ],
+    "whyItMatters": "DB 값을 직접 고치는 작업이 잦다면 UPDATE 문 대신 셀을 고치고 변경 내역을 확인한 뒤 커밋하게 된다.",
+    "tags": [
+      "인프라"
+    ]
+  },
+  {
+    "id": "aa1b61e8b5e62ce3d8e1dbea66457e305c69b116",
+    "title": "Young viewers are losing interest in AI-made content",
+    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-14T01:37:28.000Z",
+    "summary": [],
+    "whyItMatters": "",
+    "tags": []
+  },
+  {
+    "id": "2618ab9d2246cad30cd786f91c184ea02c7e65f7",
+    "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+    "url": "https://arxiv.org/abs/2612.17398",
+    "source": "arxiv",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "summary": [
+      "Anthropic의 Lean 페르마 마지막 정리 형식화에서 의미 보존 여부를 감사한 연구가 나왔다.",
+      "고정된 45개 사례는 심각도 2 미만이었고, 40개 확장 사례 중 33개는 문제 없음으로 분류됐다.",
+      "다만 독립적인 인간 재현과 양성 대조군이 없어 오류율이나 누락률은 추정하지 못했다."
+    ],
+    "whyItMatters": "자동 형식화 결과를 재사용할 때 증명 검증뿐 아니라 원래 수학을 제대로 표현했는지도 따로 확인해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "e74d9d0532222ba36e8e843435b7952ca98adf30",
+    "title": "Show GN: 에이전트 26개로 1인 회사를 굴리며 쓴 Claude Code 한국어 가이드 7편 (설치·권한 모드·hooks·서브에이...",
+    "url": "https://news.hada.io/topic?id=38974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-14T07:02:44.000Z",
+    "summary": [
+      "Claude Code 서브에이전트 26개로 1인 앱 스튜디오를 운영한 설정을 한국어 가이드 7편으로 정리했다.",
+      "개인정보 지킴이 플러그인이 개인 메일 주소가 든 빌드 명령을 막아, 공용 주소로 10곳을 고친 뒤 배포를 재개했다.",
+      "각 글은 공식 문서와 한 줄씩 대조했지만, 발췌문에는 권한 모드·hooks·서브에이전트 설정의 상세 내용이 없다."
+    ],
+    "whyItMatters": "Claude Code 에이전트에 배포를 맡긴다면 개인정보 차단 규칙과 실패 알림 경로에 공용 주소를 먼저 넣어야 한다.",
+    "tags": [
+      "AI/LLM",
+      "보안"
+    ]
+  },
+  {
+    "id": "292fc8532a3172e1bfaccb6b516088c3e7c44a32",
+    "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+    "source": "hackernews",
+    "publishedAt": "2026-12-14T00:31:21.000Z",
+    "summary": [
+      "Dropbear SSH에서 타이밍 정보가 새어 ECDSA 개인키를 뽑아낼 수 있는 CVE-2026-146431이 등록됐다.",
+      "공격자는 SSH 처리 시간 차이를 관찰해 대상의 ECDSA 개인키를 추출할 수 있는 것으로 적혔다.",
+      "NVD 발췌에는 영향받는 버전과 공격 조건, 패치 방법이 없어 실제 대응 범위는 확인되지 않는다."
+    ],
+    "whyItMatters": "취약한 Dropbear SSH를 쓰고 있다면 업데이트하고 ECDSA 키를 교체해야 한다.",
+    "tags": [
+      "보안"
+    ]
+  },
+  {
+    "id": "6606d79d3b6dd5b768c5c1915f04c13b22824d71",
+    "title": "LLMs as Automated Trading Strategy Generators",
+    "url": "https://arxiv.org/abs/2612.17405",
+    "source": "arxiv",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "summary": [
+      "LLM이 자연어와 Python 코드, 백테스트를 함께 만드는 거래 전략 생성기가 제안됐다.",
+      "19개 자산마다 5개 후보를 만들었고, 14개 자산에서 기준선보다 Sharpe는 높고 정규화 낙폭은 낮았다.",
+      "시간순 분리 검증에서 12/19 자산은 후보 하나가 Sharpe 최고치였지만, 백테스트는 단순화된 가정에 의존한다."
+    ],
+    "whyItMatters": "자동매매 전략을 LLM에 맡길 때 생성된 설명·코드·백테스트를 함께 검증하고, 실거래 경로에서는 LLM을 뺀 구조로 짜야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "69770965de04e4e1da260f2b74b4de3d62205977",
+    "title": "변호사 없이 혼자 민사소송에 나서는 사람들을 위한 안내서",
+    "url": "https://news.hada.io/topic?id=38973&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-14T06:33:08.000Z",
+    "summary": [
+      "Free Law Project가 변호사 없는 소송 당사자를 위한 Litigant Portal을 4개 주 법원과 만들고 있다.",
+      "사건 파악부터 서류 준비와 기한 관리까지 단계별로 안내하고, 사용자는 AI 도우미에게 상황을 설명할 수 있다.",
+      "각 법원 전문가가 검토한 안내를 바탕으로 하며, AI를 꺼도 무엇이 남는지는 본문에서 확인되지 않는다."
+    ],
+    "whyItMatters": "미국 4개 주에서 변호사 없이 민사소송을 진행한다면 사건별 단계와 기한을 정리할 때 이 포털을 먼저 찾게 된다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "2468dc43ad8e57507bbca51e6d9790d3a5e794be",
+    "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+    "url": "https://vurt.org/articles/leaving-canonical/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-13T23:31:19.000Z",
+    "summary": [
+      "Daniele Procida가 Canonical을 떠나 Namibia에서 오픈소스 활동을 이어갈 계획이다.",
+      "그는 5년 반 전 엔지니어링 디렉터 겸 문서화 책임자로 합류했고, 마지막 근무일은 2026년 12월 31일이다.",
+      "Namibia에서 어떤 프로젝트를 어떤 방식으로 진행할지는 발췌문만으로 확인되지 않는다."
+    ],
+    "whyItMatters": "Canonical의 문서화 책임자였던 인물이 Namibia에서 오픈소스 활동을 시작하면 현지 커뮤니티와 협업할 경로가 새로 생긴다.",
+    "tags": [
+      "업계"
+    ]
+  }
+]
