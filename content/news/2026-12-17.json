@@ -1,0 +1,136 @@
+[
+  {
+    "id": "0e740c8ab6063d1ca8f3da4d84af6ef3fc045fa7",
+    "title": "Show GN: ArachneControl – 로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP 에이전트)",
+    "url": "https://news.hada.io/topic?id=39152&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-17T01:06:14.000Z",
+    "summary": [
+      "ArachneControl이 로그인된 브라우저로 수집하는 셀프호스트 도구로 소개됐다.",
+      "서버가 수집 로직을 내려보내고, 브라우저 세션 쿠키로 사람이 보는 페이지에서 읽어 타깃에 직접 요청하지 않는다.",
+      "본문 발췌가 끝나 쓰는 세 가지 방식의 전체 구성과 세부 조건은 확인되지 않는다."
+    ],
+    "whyItMatters": "로그인 벽이 있는 사이트를 다뤄야 한다면 별도 쿠키 수집기 대신 내 브라우저를 경유하는 구조를 택하게 된다.",
+    "tags": [
+      "웹",
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "3d0c313841b4bf209c7962fae76c8a6893d00a57",
+    "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+    "url": "https://news.ycombinator.com/item?id=50927980",
+    "source": "hackernews",
+    "publishedAt": "2026-12-16T23:44:46.000Z",
+    "summary": [
+      "캐나다 의회가 Bill C-22를 통과시켰고, Windscribe가 캐나다 철수를 선언했다.",
+      "CCLA에 따르면 정부는 법원 허가 없이 디지털 서비스에 감시 도구를 넣고 위치·접촉·앱 사용 기록을 요구할 수 있다.",
+      "명령은 비공개로 내려질 수 있고 기록은 최대 6개월 보관되며, 야당은 법안에 반대했다."
+    ],
+    "whyItMatters": "캐나다에서 서비스를 운영한다면 비밀 감시 명령과 기록 보관 요구에 대응할 법적·사업적 계획이 필요해진다.",
+    "tags": [
+      "보안",
+      "업계"
+    ]
+  },
+  {
+    "id": "66353d85ff89bb04c2de288929a4633930c3a12a",
+    "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+    "url": "https://arxiv.org/abs/2612.22966",
+    "source": "arxiv",
+    "publishedAt": "2026-12-16T05:00:00.000Z",
+    "summary": [
+      "LLM 에이전트로 기계 설계를 감사 가능하게 만드는 다중 에이전트 프레임워크가 나왔다.",
+      "모든 파라미터에 출처와 근거를 붙이고, Inventor·ANSYS를 MCP로 연결해 CAD·CAE를 닫힌 고리로 묶었다.",
+      "4개 기관 실험과 2개 공학 사례에서 오래된 값 전파는 86.9%, 잘못된 도구 실행은 9.2%에서 2.6%로 줄었다."
+    ],
+    "whyItMatters": "기계 설계 자동화에 LLM을 붙인다면 잘못된 파라미터와 오래된 계산을 코드 단계에서 차단하는 구조를 도입해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "de469fc25f9883e8a40f453666d166f4d008fd36",
+    "title": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
+    "url": "https://news.hada.io/topic?id=39150&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-17T01:00:03.000Z",
+    "summary": [
+      "AI 시대에 고객 현장에서 제품을 만들고 배포하는 FDE 채용 공고가 1년 새 400% 늘었다.",
+      "전 세계 공고는 약 1,500개로 늘었고, Serval의 초기 FDE는 고객 대화 중 프로토타입까지 만들었다.",
+      "AI 코딩 도구로 구현보다 무엇을 만들지 판단하는 일이 중요해졌지만, 전체 업무 방식은 발췌만으로 알 수 없다."
+    ],
+    "whyItMatters": "고객 문제를 제품과 배포로 바로 연결하는 역할을 맡고 있다면, FDE 채용 증가에 맞춰 요구 역량과 업무 경계를 다시 정해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "ae943c8f3d36a08c62f1bef00a00a5aab10f0daf",
+    "title": "I don't want your goddamn Claude output",
+    "url": "https://news.ycombinator.com/item?id=50927814",
+    "source": "hackernews",
+    "publishedAt": "2026-12-16T23:28:40.000Z",
+    "summary": [
+      "Hacker News 글쓴이가 Claude가 만든 장문의 답변을 그대로 보내는 동료를 비판했다.",
+      "문제 삼은 건 맥락 없이 붙여 넣은 장문 출력과 “Does this make sense?” 같은 질문이다.",
+      "다만 이는 Claude의 실제 품질이나 사용 사례를 분석한 글이 아니라, 한 사용자의 강한 불만이다."
+    ],
+    "whyItMatters": "Claude 답변을 전달할 때는 원문을 던지지 말고 핵심과 자신이 확인한 판단만 함께 보내야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "37e3705db5644a627374a591a543431e959d91d1",
+    "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+    "url": "https://arxiv.org/abs/2612.22969",
+    "source": "arxiv",
+    "publishedAt": "2026-12-16T05:00:00.000Z",
+    "summary": [
+      "SkillRefiner가 과거 에이전트 실행 기록만으로 배포된 스킬을 다듬는 오프라인 방법으로 제안됐다.",
+      "긴 실행 궤적을 요약하고 반복 행동·실패 유형을 묶어 성공 사례는 유지하고 실패에는 근거를 확인한 가드레일을 만든다.",
+      "스프레드시트 조작·수학 추론·실무 pull request 검토에서 경쟁 방법보다 토큰을 1.4~42배 적게 썼다."
+    ],
+    "whyItMatters": "배포 후 재현이 어려운 에이전트라면 새 롤아웃 없이 과거 로그로 스킬 개선을 자동화할 수 있다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "330476837c830136e7580d9efdead6467b250129",
+    "title": "풀 리퀘스트를 없애고 장점만 남기기",
+    "url": "https://news.hada.io/topic?id=39149&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-17T00:50:02.000Z",
+    "summary": [
+      "Zed의 Delta 팀이 오픈소스 저장소를 빼고 수개월째 PR 없이 협업한다.",
+      "동료와 변경 사항을 논의한 뒤 자동 검사를 통과하면 병합하고, 에이전트 대화에서 리뷰를 시작한다.",
+      "리뷰어는 구현 이유와 대안을 에이전트에게 묻고, 중단된 작업도 이어가지만 최종 내용은 일부 생략됐다."
+    ],
+    "whyItMatters": "PR을 줄이려는 팀이라면 논의와 자동 검사를 남긴 채 에이전트 중심의 리뷰 흐름으로 바꿀 수 있다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "46a107ca0988dae486e0a907e02b24a63c3604e2",
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-16T20:07:25.000Z",
+    "summary": [
+      "Google이 Gemini Live 1과 Gemini Live Duplex 1 관련 글을 올렸다.",
+      "두 모델이 자연스러운 대화를 겨냥한다는 제목 외에는 구체적인 정보가 없다.",
+      "본문이 없어 음성 처리 방식, 출시 범위와 실제 사용 조건은 확인되지 않는다."
+    ],
+    "whyItMatters": "구현 방식과 사용 조건이 확인되지 않아 지금 바로 제품이나 API를 바꿀 근거는 없다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  }
+]
