@@ -1,0 +1,134 @@
+[
+  {
+    "id": "14551e3f8bf4cbea2864b104822978de2b85daca",
+    "title": "1983년산 터미널이 드러낸 systemd의 시스템 정보 노출 문제",
+    "url": "https://news.hada.io/topic?id=39264&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-19T00:08:23.000Z",
+    "summary": [
+      "1983년산 ADDS Viewpoint/3A+ 터미널에서 Debian을 부팅하자 systemd 문자열이 화면에 찍혔다.",
+      "systemd의 Bash 스크립트가 프롬프트와 명령 실행 때 시스템 식별자·현재 디렉터리를 OSC 3008 코드로 보냈다.",
+      "터미널이 이 제어 코드를 처리하지 못하면 정보가 노출되고, 세션 로그에도 같은 내용이 남을 수 있다."
+    ],
+    "whyItMatters": "구형 터미널이나 세션 로그를 쓰고 있다면 OSC 3008 문자열이 화면과 기록에 남지 않는지 먼저 확인해야 한다.",
+    "tags": [
+      "보안",
+      "인프라"
+    ]
+  },
+  {
+    "id": "0aac0c93d4c43cad08d7d467c85a8f34238b3efd",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-18T23:17:24.000Z",
+    "summary": [
+      "Anthropic의 형식 검증 parser인 Rattle에서 문법 버그 3개가 발견됐다.",
+      "예를 들어 match 안의 char 리터럴 앞에 hint를 붙이면 파일이 거부되고, 숫자 1은 받아들인다.",
+      "형식상 구현은 명세와 일치하지만, 명세가 의도와 달라 생긴 버그이며 수정 여부는 발췌에서 확인되지 않는다."
+    ],
+    "whyItMatters": "Rattle을 실제 코드에 넣으려면 형식 검증 완료라는 말만 믿지 말고 명세와 의도가 어긋나는 입력을 따로 테스트해야 한다.",
+    "tags": [
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "ac3f27054104a8b6667bc334de61b3212ac393ba",
+    "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+    "url": "https://arxiv.org/abs/2612.27260",
+    "source": "arxiv",
+    "publishedAt": "2026-12-18T05:00:00.000Z",
+    "summary": [
+      "vigiTwin이라는 약물감시 중복 신고 2차 판정 알고리즘을 개발하고 검증했다.",
+      "정밀도는 78%(39/50)에서 90%(36/40)로 올랐고, 참 양성 39건 중 36건을 유지했다.",
+      "FDA Gold·Silver 회수율은 각각 52%·39%로 같았고, MHRA는 47%에서 45%로 하락했다."
+    ],
+    "whyItMatters": "중복 스크리닝의 정밀도를 높일 때는 붙여 쓸 수 있지만, 회수율을 지키려면 더 민감한 1차 선별이 필요하다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "8cdaeace71ee7dc299f3c26b8c18d17c065bdc1b",
+    "title": "ADHD 시뮬레이터",
+    "url": "https://news.hada.io/topic?id=39263&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-19T00:05:23.000Z",
+    "summary": [
+      "ADHD 당사자 기자들의 경험과 20명 인터뷰를 바탕으로 시뮬레이터가 만들어졌다.",
+      "커피 한 잔을 만드는 과정을 따라가며 주의 전환의 어려움과 작은 과제가 쌓이는 감각을 체험한다.",
+      "본문 발췌가 끝나 있어 시뮬레이터의 세부 구성과 이용 조건은 확인되지 않는다."
+    ],
+    "whyItMatters": "ADHD 당사자의 실행 어려움을 설명할 때 추상적인 증상 목록 대신 직접 체험하는 자료를 함께 보여줄 수 있다.",
+    "tags": [
+      "웹"
+    ]
+  },
+  {
+    "id": "6add1454250a52fb90dd0597cb18fd8a775fedcf",
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "url": "https://portwatch-vi.xyz/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-18T21:47:17.000Z",
+    "summary": [
+      "GTA VI의 Linux 30 FPS 실행이 아니라, PC 포팅 시도를 추적하는 팬 사이트다.",
+      "Xbox Series 빌드의 재컴파일·에뮬레이션·포팅 진행도를 커뮤니티 테스트로 매긴다.",
+      "아직 PC에서 끝까지 플레이할 수 없으며, 유출 게임 파일은 포함하지 않는다."
+    ],
+    "whyItMatters": "GTA VI의 Linux 실행 소식으로 받아들이면 안 되며, 실제 포팅이 끝났다는 근거로 쓸 수 없다.",
+    "tags": [
+      "웹",
+      "업계"
+    ]
+  },
+  {
+    "id": "d2de5fd19c4fbb1782d8db9de0a33e6399d2a6d8",
+    "title": "Reliable Activation Steering under Sampling",
+    "url": "https://arxiv.org/abs/2612.27282",
+    "source": "arxiv",
+    "publishedAt": "2026-12-18T05:00:00.000Z",
+    "summary": [
+      "언어 모델의 activation steering 여섯 가지를 반복 샘플링으로 평가한 연구가 나왔다.",
+      "독립적으로 샘플링한 8개 응답이 모두 성공할 확률을 refusal removal은 30.1%에서 85.6%로 높였다.",
+      "honesty는 64.8%에서 81.0%로 올랐지만, 강도를 키우면 자유 형식 답변 품질이 떨어졌다."
+    ],
+    "whyItMatters": "반복 샘플링을 하지 않으면 steering의 드문 실패를 놓치므로, 배포 전 한 프롬프트에서 여러 응답을 뽑아 성공률을 확인해야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "52b2733543eb8604e6c8a816fe4acc3c31bee7f8",
+    "title": "Signal의 보안을 기계어 수준에서 정형 검증하기",
+    "url": "https://news.hada.io/topic?id=39262&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-18T23:33:21.000Z",
+    "summary": [
+      "Google DeepMind의 AlphaProof Code가 libsignal을 수정 없이 컴파일한 기계어를 정형 검증했다.",
+      "약 400만 줄의 Lean 증명을 커널이 검사해 순방향 비밀성·침해 후 보안 등을 다뤘다.",
+      "대상은 AArch64 Linux 실행 파일이며, 실행 환경 모델과 기반 암호 가정의 건전성이 전제된다."
+    ],
+    "whyItMatters": "libsignal을 검증된 AArch64 Linux 바이너리로 배포하려면 실행 환경과 암호 가정까지 함께 확인해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "보안"
+    ]
+  },
+  {
+    "id": "c0c7f0abf1ca077f43f79df4d6f048b2ae891a84",
+    "title": "Muse Glimmer 1.5",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "source": "hackernews",
+    "publishedAt": "2026-12-18T21:24:54.000Z",
+    "summary": [
+      "Meta의 Muse Glimmer 1.5 모델 페이지가 공유됐고, 30B 모델 저장소 링크가 함께 올라왔다.",
+      "Hugging Face 저장소 이름은 Muse-Glimmer-1.5-30B이며, 모델 규모가 30B로 표시된다.",
+      "발췌에는 모델의 용도, 구조, 라이선스와 실행 조건이 없어 구체적인 방식은 확인되지 않는다."
+    ],
+    "whyItMatters": "30B 모델을 도입하려면 바로 연결하기보다 저장소의 라이선스와 실행 조건부터 확인해야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  }
+]
