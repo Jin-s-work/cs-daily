@@ -1,0 +1,119 @@
+[
+  {
+    "id": "17162bddb814984262476cdfcfaa57fafbda3eb8",
+    "title": "Muse Video 2 - 소리가 있는 영상을 생성하고 편집하는 Meta의 AI 모델",
+    "url": "https://news.hada.io/topic?id=39380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-20T23:42:04.000Z",
+    "summary": [
+      "Meta가 Muse Video 2를 공개했다. 텍스트·이미지·영상·오디오로 소리 있는 영상을 만든다.",
+      "720p로 4~30초 영상을 만들고, 21:9부터 9:16까지 6개 화면 비율을 쓴다.",
+      "기존 영상의 스타일·카메라 움직임·동작·소리를 편집할 수 있고, 입출력은 각각 초당 0.08달러다."
+    ],
+    "whyItMatters": "영상 생성 파이프라인에서 소리와 참조 자료까지 한 모델로 처리하려면 API의 초당 비용을 예산에 넣어야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "a0e914825c36ed113264c473058eabec67a98aed",
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "source": "hackernews",
+    "publishedAt": "2026-12-20T19:52:05.000Z",
+    "summary": [
+      "보안 연구자가 Gemini의 실시간 업데이트 스트림에서 다른 사용자의 채팅 제목을 읽었다고 정리했다.",
+      "Punctual의 watch 경로 필터에서 계정 식별자를 빼자, 작업 중인 채팅 제목이 브라우저로 흘러왔다.",
+      "사용자 ID·채팅 링크·Google 계정이 필요 없었고, Google은 수정했으며 보상금은 $31,337이었다."
+    ],
+    "whyItMatters": "Gemini 연동이나 비동기 작업을 쓰고 있다면 채팅 제목 같은 메타데이터도 접근 제어 대상인지 다시 점검해야 한다.",
+    "tags": [
+      "보안",
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "cb832cec8979f0aad10af9257d81bd1b0028fef7",
+    "title": "macOS에 17년간 숨어 있던 버그",
+    "url": "https://news.hada.io/topic?id=39379&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-20T23:39:04.000Z",
+    "summary": [
+      "macOS의 install -C에서 17년간 묵은 HFS 압축 파일 버그가 발견됐다.",
+      "내용이 같아도 파일 플래그 복사 때 UF_COMPRESSED를 지워, 남은 압축 데이터를 읽지 못하게 만든다.",
+      "파일 플래그 복사 코드는 2001년부터 있었고, HFS 압축은 OS X 10.6부터 들어갔다."
+    ],
+    "whyItMatters": "macOS CI에서 install -C로 파일을 덮어쓴다면 압축 파일 처리와 Git HTTPS 연결 실패를 함께 점검해야 한다.",
+    "tags": [
+      "언어/런타임",
+      "보안"
+    ]
+  },
+  {
+    "id": "dc955f0de454f473c20567f84c48c43ed37dbc40",
+    "title": "3FS: High Performance Distributed Filesystem",
+    "url": "https://github.com/deepseek-ai/3fs",
+    "source": "hackernews",
+    "publishedAt": "2026-12-20T18:22:56.000Z",
+    "summary": [
+      "DeepSeek이 AI 학습·추론용 분산 파일시스템 3FS 저장소를 열었다.",
+      "저장소 설명에는 높은 성능을 목표로 하며, AI 학습과 추론 작업의 문제를 겨냥한다고 적혔다.",
+      "발췌에는 성능 수치, 내부 구성, 설치법과 운영 조건이 없어 실제 사용 방식은 확인되지 않는다."
+    ],
+    "whyItMatters": "AI 학습·추론용 분산 스토리지를 찾는다면 3FS를 후보에 추가하고, 도입 전 운영 조건을 확인해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "인프라"
+    ]
+  },
+  {
+    "id": "94edb536967017e9d944fd10ae4be93e2dc6671f",
+    "title": "Show GN: ggrep - Go 1.27 SIMD와 Lazy DFA로 만든 ripgrep 호환 검색 엔진 & regexp 가속 라이브러리",
+    "url": "https://news.hada.io/topic?id=39378&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-20T23:31:31.000Z",
+    "summary": [
+      "ggrep이 ripgrep 호환 CLI와 Go용 regexp 라이브러리로 공개됐다.",
+      "Go 1.27 SIMD로 NEON·AVX2·AVX-512 커널을 쓰고 Lazy DFA와 인덱스를 조합한다.",
+      "gg는 터미널에서 rg를 대체할 수 있지만, 실제 성능 수치는 발췌문에 없다."
+    ],
+    "whyItMatters": "코딩 에이전트의 반복 검색이 병목이라면 gg나 regexp 교체로 파일을 매번 처음부터 읽는 비용을 줄일 수 있다.",
+    "tags": [
+      "AI/LLM",
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "02253cbd32fdd312cbbaf041094138e536d47166",
+    "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+    "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+    "source": "hackernews",
+    "publishedAt": "2026-12-20T16:57:50.000Z",
+    "summary": [
+      "University of Kansas 연구 결과, 블루베리를 먹으면 인지 관련 뇌 영역의 혈류가 늘었다.",
+      "KU trial에서 확인된 변화지만, 섭취량이나 측정 시점 같은 실험 구성은 발췌에 없다.",
+      "본문이 없어 참가자 수, 대조군 유무, 인지 기능 점수 변화는 확인되지 않는다."
+    ],
+    "whyItMatters": "블루베리 섭취만으로 인지 기능이 좋아진다고 결론 내리기 전에 연구 설계와 실제 점수 변화를 확인해야 한다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "1da4307a28d2d84173703ab04ea4178853ef07ee",
+    "title": "Google, 더 많은 검색 결과를 보려면 로그인이 필요하다고 확인",
+    "url": "https://news.hada.io/topic?id=39377&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-20T22:42:56.000Z",
+    "summary": [
+      "Google 검색에서 계정 없이 볼 수 있는 결과가 세 번째 페이지까지로 제한됐다.",
+      "네 번째 페이지부터는 스팸과 대규모 자동 스크래핑을 막기 위해 로그인이 필요하다.",
+      "현재 데스크톱 브라우저에서만 확인됐고, Android 브라우저는 제한 없이 검색되는 것으로 보인다."
+    ],
+    "whyItMatters": "검색 결과를 여러 페이지 확인하는 작업은 데스크톱에서도 Google 로그인 절차를 포함해야 한다.",
+    "tags": [
+      "웹",
+      "보안"
+    ]
+  }
+]
