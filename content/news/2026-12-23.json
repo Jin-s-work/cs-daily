@@ -1,0 +1,133 @@
+[
+  {
+    "id": "b7499195b240bec6def4f57622a0d97363c659dd",
+    "title": "Blood - 네이티브 코드와 WebAssembly로 컴파일되는 시스템 프로그래밍 언어",
+    "url": "https://news.hada.io/topic?id=39535&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-23T00:31:58.000Z",
+    "summary": [
+      "Blood가 네이티브 코드와 WebAssembly로 컴파일되는 시스템 프로그래밍 언어로 소개됐다.",
+      "가비지 컬렉터·수명 매개변수 없이 소유권을 검사하고, WebAssembly 모듈은 Rust보다 25~27% 작았다.",
+      "초기 프리알파 단계이며, 1.0 전 하위 호환성에 관한 세부 내용은 확인되지 않는다."
+    ],
+    "whyItMatters": "시스템 언어 후보를 고를 때 Rust보다 작은 WebAssembly 산출물과 서비스 교체 가능한 구조를 비교 대상으로 넣게 된다.",
+    "tags": [
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "c38f326ed670140c8411e72259496119e15ca138",
+    "title": "The Blood programming language",
+    "url": "https://github.com/anomalyco/blood",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T20:37:35.000Z",
+    "summary": [
+      "anomalyco의 Blood 프로그래밍 언어 저장소가 Hacker News에 올라왔다.",
+      "GitHub 저장소에는 이슈 309개와 풀 리퀘스트 187개가 표시된다.",
+      "발췌에는 언어의 문법, 컴파일 방식, 성능 수치가 없어 구체적인 내용은 확인되지 않는다."
+    ],
+    "whyItMatters": "현재 발췌만으로는 Blood를 도입할 근거가 없어 저장소 내용을 더 확인해야 한다.",
+    "tags": [
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "ab94c1a216f0d84351756fb7b56a6cf094b875e6",
+    "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+    "url": "https://arxiv.org/abs/2612.31364",
+    "source": "arxiv",
+    "publishedAt": "2026-12-22T05:00:00.000Z",
+    "summary": [
+      "재료과학에서 AI가 일반적 난제를 풀기 어려운 ‘AI-resistance’ 개념을 제안했다.",
+      "다전자 상호작용부터 결정 구조 예측까지 7개 문제를 전자·원자·거시적 규모로 정리했다.",
+      "이 문제들은 다항시간 풀이가 보장되지 않으며, 실험은 계산복잡도에 묶이지 않는다고 설명한다."
+    ],
+    "whyItMatters": "재료 탐색에서 AI의 후보 제안만으로 풀리지 않는 문제에는 실험 설계를 함께 남겨둬야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "7bb374919a33282de50db976fd08f3d72fd94177",
+    "title": "Vercel tui - TypeScript 터미널 앱을 Node.js 없이 실행할 수 있는 단일 파일로 빌드",
+    "url": "https://news.hada.io/topic?id=39534&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-23T00:30:02.000Z",
+    "summary": [
+      "Vercel Labs의 tui가 TypeScript 터미널 앱을 Node.js 없이 단일 네이티브 파일로 빌드한다.",
+      "첫 프레임이 1.7ms, 최대 메모리가 3.6MB라 Node.js 24의 94ms·101MB보다 낮다.",
+      "view 함수는 현재 상태로 전체 화면을 그린 뒤 바뀐 부분만 터미널에 보내며, 키보드·마우스와 유니코드 너비를 처리한다."
+    ],
+    "whyItMatters": "터미널 앱을 배포할 때 사용자가 Node.js를 따로 설치하지 않아도 되고 메모리 부담도 줄어든다.",
+    "tags": [
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "3af358c9e8894f02e9f8827d85e68967902dcb14",
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T20:33:31.000Z",
+    "summary": [
+      "OpenRouter가 기존 ZDR보다 기준이 높은 Verified ZDR 등급을 시작했다.",
+      "활성화하면 요청이 검증된 provider로만 가며, 첫날 127개 모델에서 쓸 수 있다.",
+      "참여 provider는 ZDR 정의에 따른 분기별 독립 감사를 통과해야 하며, Modal이 첫 provider다."
+    ],
+    "whyItMatters": "민감한 프롬프트를 보낼 때 Verified ZDR을 켜면 독립 감사를 통과한 provider로만 요청이 간다.",
+    "tags": [
+      "보안"
+    ]
+  },
+  {
+    "id": "42c4d6c67bb7d08cbed729954834aeb7cd6b0123",
+    "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+    "url": "https://arxiv.org/abs/2612.31382",
+    "source": "arxiv",
+    "publishedAt": "2026-12-22T05:00:00.000Z",
+    "summary": [
+      "AI 보조 심사가 보고서 정확도를 높여도 Area Chair의 후속 업무는 늘 수 있다는 연구가 나왔다.",
+      "Bayesian 분석과 PeerReview Bench 실험에서 독립적인 소량의 인간 판단이 이 증가를 없애고 업무를 크게 줄였다.",
+      "실험은 전문가가 주석한 실제 리뷰를 썼고, 필요한 독립 판단의 정확한 양은 제시하지 않았다."
+    ],
+    "whyItMatters": "AI 리뷰 파이프라인을 짠다면 독립적인 인간 판단 단계를 남겨 Area Chair의 추가 평가 부담을 줄여야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "5d9379f1ebff9ae81f78b432eaa141c4c7632e53",
+    "title": "놓치는 즐거움: 기술 피드는 덜 읽고 내 데이터로 직접 검증하기",
+    "url": "https://news.hada.io/topic?id=39533&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-23T00:22:37.000Z",
+    "summary": [
+      "기술 피드를 빠짐없이 읽기보다, 오래 회자되는 소식만 골라 직접 검증하자는 글이 나왔다.",
+      "WarpStream의 ‘40배 빠른’ 수치는 쓰기 호출 하나의 측정값이고, 운영 클러스터에서는 2~3배였다.",
+      "검증 비용과 실패 손실을 따져야 하며, 단기간에 확인하기 어려운 아키텍처 선택은 쉽게 판단하기 어렵다."
+    ],
+    "whyItMatters": "새 기술을 바로 따라가기보다 내 데이터와 운영 조건으로 검증할 때까지 도입을 미루게 된다.",
+    "tags": [
+      "업계",
+      "인프라"
+    ]
+  },
+  {
+    "id": "cb810989b9de80d59dd3f7e2832e29b434cd7f79",
+    "title": "Anthropic's Crypto-Notes",
+    "url": "https://github.com/anthropics/crypto-notes",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T19:56:29.000Z",
+    "summary": [
+      "Anthropic이 ‘crypto-notes’라는 공개 GitHub 저장소를 올렸다.",
+      "저장소 이름과 공개 상태만 확인되며, 암호학 관련 내용인지는 본문에서 알 수 없다.",
+      "발췌에는 README나 코드 설명이 없어 구현 방식과 사용 방법은 확인되지 않는다."
+    ],
+    "whyItMatters": "암호학 자료나 코드를 찾는 중이라면 저장소를 직접 열어 README와 파일 구성을 먼저 확인해야 한다.",
+    "tags": [
+      "보안"
+    ]
+  }
+]
