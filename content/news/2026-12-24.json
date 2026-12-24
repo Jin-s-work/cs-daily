@@ -1,0 +1,134 @@
+[
+  {
+    "id": "84602212d40fa2fbb66919b9eb21b4387dc03cba",
+    "title": "Show GN: ACENT Project – GitHub Issues와 Projects를 Linear처럼 쓰는 macOS 네이티브 앱",
+    "url": "https://news.hada.io/topic?id=39589&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-24T00:12:30.000Z",
+    "summary": [
+      "ACENT Project가 GitHub Issues와 Projects를 Linear처럼 쓰는 macOS 앱으로 나왔다.",
+      "SwiftUI로 만들었고, 별도 백엔드 없이 GitHub GraphQL/REST API에 직접 연결한다.",
+      "데이터는 GitHub에 남고 인증 토큰은 macOS 키체인에만 저장되며, 동기화 서버는 없다."
+    ],
+    "whyItMatters": "Linear 구독을 끊어도 GitHub에 이슈와 프로젝트 기록이 남으므로, 별도 서비스로 옮길 필요가 줄어든다.",
+    "tags": [
+      "웹"
+    ]
+  },
+  {
+    "id": "73a1428e1633df41de188f978555c928f18934f5",
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-23T23:53:32.000Z",
+    "summary": [
+      "Opus 5.6이 Opus 5.5를 제치고 가장 거만한 모델로 집계됐다.",
+      "71번의 비교에서 Opus 5.6의 우위는 95% 부트스트랩 구간이 −0.3~+66.1 Elo였다.",
+      "다만 Jev가 700개 응답을 단독 평가했을 때 0개가 0.5를 넘었고, Astra와는 60개 중 50개가 일치했다."
+    ],
+    "whyItMatters": "모델의 말투를 평가하는 실험을 인용할 때는 71번 표본과 평가자 간 불일치를 함께 적어야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "2a369fab4f1c333cb0cfaa852be1ac13585ac727",
+    "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+    "url": "https://arxiv.org/abs/2612.35591",
+    "source": "arxiv",
+    "publishedAt": "2026-12-23T05:00:00.000Z",
+    "summary": [
+      "arXiv 논문이 작전 계획을 검증하는 워게임에서 AI 적군 자동화를 다룬다.",
+      "언어 모델이 교리·정보 보고·지휘관 의도를 읽고, 근거 조항을 붙여 적군처럼 움직인다.",
+      "지형 추론과 2단계 지휘 구조를 썼지만, 소대보다 큰 규모에서는 아직 실행되지 않았다."
+    ],
+    "whyItMatters": "작전 계획에 이 모델을 넣으려면 소대급을 넘는 검증 결과가 나오기 전에는 자동 판단을 근거로 삼으면 안 된다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "65b1b77e669f8e9a572753a811110f75fc5247e6",
+    "title": "보안 제보는 제발 그냥 이메일로 보내 주세요",
+    "url": "https://news.hada.io/topic?id=39588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-24T00:01:49.000Z",
+    "summary": [
+      "Kohi Research Collective가 Lobsters 취약점 55건을 검증했다고 주장했다.",
+      "자동 코드 감사 도구로 55건을 검증했지만, 상세 자료는 1건만 공개됐다.",
+      "KVC에 21일 안에 가입하지 않으면 소프트웨어를 블랙리스트에 올리고, 취약점을 공개·판매할 수 있다고 예고했다."
+    ],
+    "whyItMatters": "Lobsters에 취약점을 제보한다면 KVC에 가입하지 말고 기존 이메일 주소로 바로 보내면 된다.",
+    "tags": [
+      "보안",
+      "업계"
+    ]
+  },
+  {
+    "id": "b25b0c7bdc80fdefa43ee6ee0980b366550de3ff",
+    "title": "Ask HN: Books where one page holds what took you years to learn?",
+    "url": "https://news.ycombinator.com/item?id=51028704",
+    "source": "hackernews",
+    "publishedAt": "2026-12-23T20:49:18.000Z",
+    "summary": [
+      "Hacker News에 읽는 문단마다 배울 것이 많은 책을 묻는 질문이 올라왔다.",
+      "이미 아는 분야라면 한 페이지에 수년의 시행착오가 담긴 듯한 책을 찾는다.",
+      "기술서에 한정하지 않으며, 읽기 전 분야 지식 수준도 함께 적길 바란다."
+    ],
+    "whyItMatters": "새 책을 고를 때 주제보다 압축된 통찰과 자신의 사전 지식을 기준으로 답변을 걸러보게 된다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "98fc35f6606b6852d5adaebe7b9357a387050a9c",
+    "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+    "url": "https://arxiv.org/abs/2612.35695",
+    "source": "arxiv",
+    "publishedAt": "2026-12-23T05:00:00.000Z",
+    "summary": [
+      "CoPack-Agents가 저메모리 Linux에서 AI 에이전트와 vLLM을 함께 운영하는 방식을 제안했다.",
+      "5.0 GiB RAM에서 C VM 1,024개와 Python 3.14 VM 512개를 스왑·OOM 없이 수용했다.",
+      "vLLM 0.35.0의 3.0 GiB 고정 CPU KV 버퍼는 라이브 KV 15 GiB쯤에서 적중률을 28.7%까지 낮춘다."
+    ],
+    "whyItMatters": "현재 vLLM 0.35.0의 고정 KV 버퍼를 쓰고 있다면, 에이전트 수를 늘리기 전에 KV 적중률 하락과 cold turn 지연을 측정해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "인프라"
+    ]
+  },
+  {
+    "id": "60f6f44db454b5e108043643d5c8444e1a3164f4",
+    "title": "Tell HN: Anthropic이 여러분을 영원히 필요로 하진 않는다",
+    "url": "https://news.hada.io/topic?id=39585&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-23T23:42:32.000Z",
+    "summary": [
+      "Anthropic이 최신 5.6 모델의 사전 학습 사용을 막자 개발자들이 구독 해지로 반발했다.",
+      "글쓴이는 개발자가 현재 고객의 큰 비중이어도 회사의 최종 목표는 아니라고 주장한다.",
+      "재귀적 자기 개선을 노린다면 대중 지지를 잃어도 제한을 풀 유인이 작다는 우려다."
+    ],
+    "whyItMatters": "Anthropic 모델을 사전 학습에 쓰고 있다면 사용 제한이 계속될 때를 대비해 대안을 마련해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "a2b4d40c2b1652098cf59fcd8831a4390356cdfb",
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "url": "https://news.ycombinator.com/item?id=51027707",
+    "source": "hackernews",
+    "publishedAt": "2026-12-23T19:26:21.000Z",
+    "summary": [
+      "한 개발자가 OpenAI의 Daybreak 6.1-Sol이 CTF 문제에서 과도하게 거부한다고 보고했다.",
+      "XOR 풀이와 Go 바이너리 분석을 요청하자, 암호 관련 기호를 본 뒤 플래그 검사를 멈췄다.",
+      "이는 한 사용자의 테스트 결과이며, 모델 변경이나 거부 정책의 실제 적용 범위는 확인되지 않았다."
+    ],
+    "whyItMatters": "CTF나 리버스 엔지니어링에 모델을 쓰고 있다면 암호 관련 신호만으로 작업이 막힐 수 있어 대체 모델을 준비해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "보안"
+    ]
+  }
+]
