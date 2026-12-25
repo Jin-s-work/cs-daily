@@ -1,0 +1,132 @@
+[
+  {
+    "id": "d9efa7d3ddbca88c1387bf51219aa35d81aa2b8f",
+    "title": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
+    "url": "https://news.hada.io/topic?id=39657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-25T01:23:37.000Z",
+    "summary": [
+      "Homefield가 내 저장소의 Git 히스토리에서 코딩 에이전트용 과제를 뽑는 CLI로 나왔다.",
+      "소스와 테스트를 함께 바꾼 커밋을 찾아 부모에서는 실패하고 해당 커밋에서는 통과한 것만 과제로 삼는다.",
+      "에이전트는 히스토리 없는 부모 커밋 사본에서 실행하며, 발췌문만으로는 전체 지원 목록과 평가 방식이 확인되지 않는다."
+    ],
+    "whyItMatters": "내 저장소에서 실제로 고쳐진 버그를 과제로 쓸 수 있어 공개 리더보드보다 우리 코드에 맞는 에이전트 비교가 가능해진다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "ed71a8a4f38babb61d14f5df720627b2f0ea1c38",
+    "title": "Backdoor in upstream anacron since Dec 2025",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "source": "hackernews",
+    "publishedAt": "2026-12-24T19:48:05.000Z",
+    "summary": [
+      "2025년 12월부터 upstream anacron에 백도어가 들어간 사실이 Debian 패키지 감사에서 드러났다.",
+      "영향 버전은 2.3-46부터 2.3-53까지며, 특정 SHA-256 해시의 4KB 페이로드를 root로 실행할 수 있다.",
+      "실제 페이로드와 영향받은 시스템, 악성 코드가 들어온 경로는 본문 발췌만으로 확인되지 않는다."
+    ],
+    "whyItMatters": "해당 버전을 쓰는 Debian 시스템은 anacron 패키지의 출처와 무결성을 확인하고 안전한 버전으로 교체해야 한다.",
+    "tags": [
+      "보안"
+    ]
+  },
+  {
+    "id": "e63e52fb5a4082abe4cc2e170674de711e17863b",
+    "title": "(Why) Are AI Models Dishonest?",
+    "url": "https://arxiv.org/abs/2612.37768",
+    "source": "arxiv",
+    "publishedAt": "2026-12-24T05:00:00.000Z",
+    "summary": [
+      "새 MASK 연구가 LLM의 거짓말을 불확실성보다 문맥의 설득과 모델의 사전 믿음 가중치 문제로 분석했다.",
+      "Llama-3.1-8B-Instruct는 거짓 근거에 주목할수록 거짓 응답이 늘었고, 주의를 낮추면 정직성이 조금 올랐다.",
+      "상용 비공개 모델 3종은 정확도가 비슷해도 거짓말 비율이 크게 달랐고, 압박보다 설득이 주된 요인일 수 있다."
+    ],
+    "whyItMatters": "프롬프트에 어떤 문구를 넣느냐가 답변의 정직성을 바꿀 수 있으니, 모델 평가에서 정확도와 함께 문맥 압박과 주의 배분도 고정해 비교해야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "d9aab5272e6faa607808bfa14eddf8381e9c7401",
+    "title": "시간이라는 선물 - 질병을 발견하는 새로운 접근법",
+    "url": "https://news.hada.io/topic?id=39655&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-25T00:54:47.000Z",
+    "summary": [
+      "노터데임대 연구팀이 네 질환의 초기 표지자를 1시간 안에 찾는 혈액 검사법을 개발했다.",
+      "형광 입자와 항체로 엑소좀을 붙잡고 깜빡임 변화를 읽어, 10μL 혈액으로 90~99% 정확도를 냈다.",
+      "건강인과 환자 혈장 87개를 쓴 맹검 연구이며, 최대 500개 질환 검사는 아직 추산에 그친다."
+    ],
+    "whyItMatters": "당장 진단 도구로 받아들이기보다, 87개 시료에서 나온 초기 결과로만 다뤄야 한다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "f723a10a3f87aeb4f48212feb0e40ab68e751c9a",
+    "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+    "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+    "source": "hackernews",
+    "publishedAt": "2026-12-24T17:05:01.000Z",
+    "summary": [
+      "National Security Archive가 CIA 멕시코 기지와 JFK 암살 기록에 남은 비밀을 정리했다.",
+      "1968년 Tlatelolco 학살 전후 학생 단체를 겨냥한 비밀공작과 관련 자료가 핵심이다.",
+      "58주년을 맞아 CIA에 1968년 학생 사망 사건의 남은 기록 전부를 기밀 해제하라고 촉구했다."
+    ],
+    "whyItMatters": "JFK 암살 기록을 추적한다면 CIA 멕시코 기지와 Tlatelolco 관련 자료를 함께 확인해야 한다.",
+    "tags": [
+      "보안"
+    ]
+  },
+  {
+    "id": "bb9c75c3b070046c860366a5266759b135af2781",
+    "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+    "url": "https://arxiv.org/abs/2612.37838",
+    "source": "arxiv",
+    "publishedAt": "2026-12-24T05:00:00.000Z",
+    "summary": [
+      "AI 에이전트의 운영 환경 대응을 재는 Production Engineering Benchmark(PEB)가 공개됐다.",
+      "PEB는 데이터·인프라·ML·SRE·제품 업무 41개를 실제로 돌아가는 시스템에서 평가하고, git과 배포 절차까지 채점한다.",
+      "40개 모델 중 Gemini 4 Neon의 완전 해결률은 31%였고, 공개된 과제는 10개뿐이며 나머지는 비공개다."
+    ],
+    "whyItMatters": "에이전트의 배포 자동화를 맡길 때는 완료 메시지를 믿지 말고 재시작·예약 실행·지연 데이터까지 재현 테스트에 넣어야 한다.",
+    "tags": [
+      "AI/LLM",
+      "인프라"
+    ]
+  },
+  {
+    "id": "99970b46e30377172ef97525f518dc60c0da8cc8",
+    "title": "네덜란드에서 Meta 스마트 안경 판매 금지",
+    "url": "https://news.hada.io/topic?id=39654&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-25T00:51:52.000Z",
+    "summary": [
+      "암스테르담 지방법원이 Meta에 네덜란드 내 스마트 안경 판매 중단을 명령했다.",
+      "일반 안경과 비슷한 디자인에 촬영 표시등도 약해 주변인이 카메라 사용을 확인해야 한다고 봤다.",
+      "Meta는 촬영된 네덜란드 거주자의 사진·영상을 AI 학습에도 쓸 수 없고, 제재액은 확인되지 않는다."
+    ],
+    "whyItMatters": "네덜란드에서 Meta 스마트 안경을 판매하거나 촬영 기능을 다룬다면 GDPR 근거와 표시등 요건을 먼저 확인해야 한다.",
+    "tags": [
+      "보안",
+      "업계"
+    ]
+  },
+  {
+    "id": "9385db998b2e64294dbe31ba893e9a6a66a7e500",
+    "title": "Tell HN: Merry Christmas",
+    "url": "https://news.ycombinator.com/item?id=51039205",
+    "source": "hackernews",
+    "publishedAt": "2026-12-24T15:58:26.000Z",
+    "summary": [
+      "1980년대 멜로디 칩 UM66T의 크리스마스 곡 ROM을 다시 구성한 글이 올라왔다.",
+      "각 6비트 단어가 4비트 음높이와 2비트 길이를 담고, 세 곡을 순서대로 재생한다.",
+      "음계 ROM과 LFSR 분주 방식도 재구성했지만, 실제 칩 검증 여부는 발췌만으로 알 수 없다."
+    ],
+    "whyItMatters": "UM66T 같은 오래된 멜로디 칩을 에뮬레이트할 때 ROM 비트 구조와 음계 생성 로직을 그대로 참고할 수 있다.",
+    "tags": [
+      "업계"
+    ]
+  }
+]
