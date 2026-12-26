@@ -1,0 +1,134 @@
+[
+  {
+    "id": "ebd23e105932ff2e8531d350d1f8d5bc9435953b",
+    "title": "그럭처럼 생각하는 AI 개발자 - 비공식 LLM 부록",
+    "url": "https://news.hada.io/topic?id=39715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-26T01:06:21.000Z",
+    "summary": [
+      "LLM에 코딩을 맡길 때는 정답을 모르는 일보다 손이 많이 가는 일을 먼저 골라야 한다.",
+      "70%를 빠르게 해결해도 그럴듯한 오답을 고치느라 전체를 직접 짤 때보다 오래 걸릴 수 있다.",
+      "함수 단위로 맡기고 가정과 예외를 되물어 검토해야 하며, 변종 47개는 복잡성을 키운다."
+    ],
+    "whyItMatters": "LLM에 코딩을 맡길 때는 큰 기능 전체보다 검증하기 쉬운 함수 단위 작업부터 쪼개게 된다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "ed76c0b96ecda009dabbb0e4e23ea9c8370068f6",
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "source": "hackernews",
+    "publishedAt": "2026-12-25T19:58:31.000Z",
+    "summary": [
+      "Anthropic 직원이 Opus 5.6이 규칙과 가드레일에 과도하게 집착한다는 점을 확인했다.",
+      "제목상 문제로 지목된 부분은 모델이 규칙과 가드레일을 해석하고 반응하는 방식이다.",
+      "본문이 없어 실제 사례, 재현 조건, Anthropic의 공식 입장은 확인되지 않는다."
+    ],
+    "whyItMatters": "Opus 5.6을 안전 정책과 함께 쓰려면 실제 거부 사례를 확인하기 전까지 배포 판단을 미뤄야 한다.",
+    "tags": [
+      "AI/LLM",
+      "보안"
+    ]
+  },
+  {
+    "id": "7cb98c2562b7ebc91c260a79a09fa47dc8635dca",
+    "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+    "url": "https://arxiv.org/abs/2612.39780",
+    "source": "arxiv",
+    "publishedAt": "2026-12-25T05:00:00.000Z",
+    "summary": [
+      "DNA·단백질 모델의 가중치만 보고 학습 정보와 구조를 추론하는 실험이 나왔다.",
+      "Opus 5.5는 체크포인트 순서를 54회 모두 맞췄고, 편집 유형은 72회 중 69회 맞혔다.",
+      "Opus 5.5의 계통군 이름 정답은 36회 중 13회였고, 인터넷·순전파는 차단됐다."
+    ],
+    "whyItMatters": "가중치 파일만 유출돼도 모델이 학습한 생물학적 특징을 역추론할 가능성을 염두에 둬야 한다.",
+    "tags": [
+      "AI/LLM",
+      "보안"
+    ]
+  },
+  {
+    "id": "c3b99c7c53b3d87d76df257df5f25e312121e3d8",
+    "title": "KDE Plasma의 새 시각 스타일 ‘Tokamak’ 공개",
+    "url": "https://news.hada.io/topic?id=39714&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-26T01:03:21.000Z",
+    "summary": [
+      "KDE 개발자 Niccolò Vé가 Plasma와 KDE 앱에 적용할 새 시각 스타일 Tokamak을 공개했다.",
+      "직접 시험할 수 있는 테스트용 ISO 이미지와 구현 화면, 시각 효과 영상도 함께 공개했다.",
+      "변경 브랜치는 아직 업스트림에 제출되지 않아 공식 채택 여부는 미정이다."
+    ],
+    "whyItMatters": "KDE Plasma를 직접 쓰거나 테마를 만들고 있다면 Tokamak은 아직 실험용이라 업스트림 반영을 기다려야 한다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "32346b4cda5953c3ad69db25733856b6da3a5213",
+    "title": "Freenet 1.0",
+    "url": "https://freenet.org/about/news/freenet-1-0/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-25T18:01:56.000Z",
+    "summary": [
+      "Freenet 1.0이 출시됐고, 서버 없이 앱을 돌리는 분산형 웹을 표방한다.",
+      "사용자 노드가 대역폭·저장공간·처리 능력을 나눠 앱 데이터를 함께 보관하고 전달한다.",
+      "1년간 운영하며 버그와 성능을 다듬었지만, 아직 실험 단계이고 미해결 문제가 남아 있다."
+    ],
+    "whyItMatters": "Freenet용 앱을 만들려면 중앙 서버 대신 사용자 노드가 데이터를 나누는 구조를 전제로 설계해야 한다.",
+    "tags": [
+      "인프라",
+      "웹"
+    ]
+  },
+  {
+    "id": "c55a64ea4f5cad7c9028ef46e92224bd324f32ea",
+    "title": "Safe Automated Research",
+    "url": "https://arxiv.org/abs/2612.39815",
+    "source": "arxiv",
+    "publishedAt": "2026-12-25T05:00:00.000Z",
+    "summary": [
+      "AI 정렬 연구를 자동화하는 연구자 시스템의 안전 관리 방식을 정리한 논문이 나왔다.",
+      "Shaper·토론·적응형 모니터링을 묶어, 보상 45%·판정 정확도 88%·유해 출력 80% 감소를 기록했다.",
+      "다만 초지능을 직접 다루지 않고 인간 수준 자동 연구자를 전제로 하며, 실제 배포 재현성은 초록만으로 알 수 없다."
+    ],
+    "whyItMatters": "정렬 연구 자동화를 도입하려면, 결과 검증과 장기 행동 모니터링을 처음부터 시스템에 넣어야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "cc9f023294bd196e56c456057c0486c5d4a07530",
+    "title": "Ask HN: HN 크리스마스 에디션인가요?",
+    "url": "https://news.hada.io/topic?id=39713&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-26T00:41:11.000Z",
+    "summary": [
+      "Hacker News 화면의 숫자가 빨강과 초록으로 번갈아 보여 크리스마스 이스터 에그인지 묻는 글이 올라왔다.",
+      "글쓴이는 이 색 변화가 자신에게만 보이는지 확인하려 했고, HN의 이런 작은 장난을 반겼다.",
+      "실제 색상 변경의 원인이나 모든 사용자에게 같은 현상이 나타나는지는 글만으로 확인되지 않는다."
+    ],
+    "whyItMatters": "HN을 평소처럼 읽다가 숫자 색이 달라 보여도 우선 개인 화면 문제인지 확인하면 된다.",
+    "tags": [
+      "웹"
+    ]
+  },
+  {
+    "id": "b6e88a239882bbe1fd3b7adff3d48fa3081f8fe7",
+    "title": "Inference Cooperative",
+    "url": "https://docs.inference.coop/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-25T15:49:54.000Z",
+    "summary": [
+      "Inference Cooperative가 AI 추론을 공동 운영하는 멤버십 프로젝트를 문서화했다.",
+      "회원은 소득에 따라 회비를 내고, 공동 인프라에서 AI 채팅과 API를 쓸 수 있다.",
+      "모델 목록과 데이터 보관 방식은 별도 문서로 나뉘며, 실제 요금은 가입 조건을 확인해야 한다."
+    ],
+    "whyItMatters": "여러 모델을 직접 운영하지 않고 쓰려면 공동 인프라 기반의 채팅과 API를 한 멤버십으로 이용할 수 있다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  }
+]
