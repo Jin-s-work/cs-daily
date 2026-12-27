@@ -1,0 +1,112 @@
+[
+  {
+    "id": "36f41898525a103a95ad8f0e349ee457f98858f9",
+    "title": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
+    "url": "https://news.hada.io/topic?id=39761&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-27T00:20:02.000Z",
+    "summary": [
+      "NVIDIA가 터미널 하나에서 여러 가상 머신과 AI 에이전트를 다루는 NOCA를 공개했다.",
+      "CLI에서 여러 VM과 에이전트를 만들고 관리하며, 8개 VM에서 8개 작업을 동시에 실행한다.",
+      "OpenShell 샌드박스에서 에이전트를 실행하고 조작 대상 컴퓨터는 별도 격리되지만, 세부 권한은 확인되지 않는다."
+    ],
+    "whyItMatters": "여러 작업을 병렬로 돌리는 에이전트 실험을 VM 관리와 역할 분리까지 한 CLI에서 재현할 수 있다.",
+    "tags": [
+      "AI/LLM",
+      "인프라"
+    ]
+  },
+  {
+    "id": "a9af9ae6594c0b33f77db891c779391c359e40c8",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "source": "hackernews",
+    "publishedAt": "2026-12-26T16:19:19.000Z",
+    "summary": [
+      "Epoch AI가 노트북 크기로 구동할 수 있는 오픈 모델이 프론티어 AI 성능에 도달하는 시점을 분석했다.",
+      "2024년 1월 이후 가장 성능 높은 오픈 웨이트 모델을 추적했으며, 프론티어와의 격차는 약 11개월로 제시됐다.",
+      "발췌가 중간에 끊겨 모델 크기 기준과 비교 대상, 측정 방법은 확인되지 않는다."
+    ],
+    "whyItMatters": "오픈 모델을 노트북급 장비에서 쓸 계획이라면 프론티어 모델과의 성능 격차가 약 11개월이라는 기준으로 기대치를 잡게 된다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "c8a2b1d6ca5a43880e33dd9b46cb8521babf21e5",
+    "title": "Molmo3-8B - 사진에서 물체까지의 거리와 잡을 위치를 짚어 주는 비전 언어 모델",
+    "url": "https://news.hada.io/topic?id=39760&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-27T00:10:02.000Z",
+    "summary": [
+      "Molmo3-8B가 사진 속 지점의 거리와 표면 방향을 추정하는 비전 언어 모델로 소개됐다.",
+      "DoPoints로 물체를 잡을 위치와 방향을 짚고, 점·픽셀 영역·3D 경계 상자로 표시한다.",
+      "Omni3D AP3D는 32.1로 Qwen3.5-4B 26.1, GPT-6 Astra 13.4보다 높다."
+    ],
+    "whyItMatters": "로봇 조작이나 3D 장면 이해를 만들고 있다면, 2D 영역 지정보다 직접적인 공간 좌표 출력을 시험해 볼 수 있다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "677732794104c8af9eeef8f71c171308c926bf3f",
+    "title": "If using Opus 5.6, check your projects and skills with a different provider",
+    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-26T15:33:02.000Z",
+    "summary": [],
+    "whyItMatters": "",
+    "tags": []
+  },
+  {
+    "id": "7bcc494a24e29cd20718bb7421cd9c952d142c76",
+    "title": "HDLab Lightning - RTX 3060에서 30B 모델을 초당 90토큰으로 돌리는 추론 엔진",
+    "url": "https://news.hada.io/topic?id=39759&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-27T00:00:04.000Z",
+    "summary": [
+      "Rust와 CUDA로 만든 오픈소스 LLM 추론 엔진 HDLab Lightning이 나왔다.",
+      "Python·PyTorch·Triton 없이 GPU 커널을 직접 구현해 RTX 3060에서 30B 모델이 초당 91.5토큰 나왔다.",
+      "벤치마크는 3비트급 양자화와 추측 디코딩을 썼고, 실행 파일은 Windows 19MiB, Linux 54.8MiB다."
+    ],
+    "whyItMatters": "RTX 3060 12GB에서도 30B 모델을 초당 91.5토큰으로 돌릴 수 있어 로컬 추론 환경을 가볍게 꾸릴 수 있다.",
+    "tags": [
+      "AI/LLM",
+      "언어/런타임"
+    ]
+  },
+  {
+    "id": "76ae0a6247fe05a8270842aa2a31cfe1a5bad854",
+    "title": "Tell HN: Everyone is building something and no one is using anything",
+    "url": "https://news.ycombinator.com/item?id=51061881",
+    "source": "hackernews",
+    "publishedAt": "2026-12-26T15:10:46.000Z",
+    "summary": [
+      "Hacker News에 소프트웨어는 넘치는데 실제로 쓰는 사람은 없다는 글이 올라왔다.",
+      "매일 수천 개의 프로젝트가 나오지만, 같은 커뮤니티의 사람들까지 각자 만들기에 남의 도구를 설치하지 않는다.",
+      "글쓴이는 에이전트의 작업을 선택지로 묶고 큰 조직이 과제를 정하자고 했지만, 이는 제안일 뿐 효과는 확인되지 않았다."
+    ],
+    "whyItMatters": "직접 만든 도구를 쓰지 않는 문제가 반복된다면, 새 프로젝트보다 사용자를 모으고 실제 설치를 유도하는 일이 먼저다.",
+    "tags": [
+      "업계",
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "45b8cab11fe9bccb692f4f766b08f704dc84a140",
+    "title": "Ask HN: AI 시대에 어떻게 사업을 일궈 나갈 생각이신가요?",
+    "url": "https://news.hada.io/topic?id=39758&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-26T23:32:42.000Z",
+    "summary": [
+      "Hacker News에서 AI 시대에 1인 개발자가 사업을 만드는 방법을 묻는 글이 화제가 됐다.",
+      "AI가 무엇이든 만들 수 있지만 실제로 쓰이는 제품은 부족하다는 문제의식에서 출발했다.",
+      "발췌만으로는 어떤 사업 전략이나 실행 사례가 나왔는지 구체적으로 확인되지 않는다."
+    ],
+    "whyItMatters": "1인 개발자라면 AI로 기능을 만드는 데서 멈추지 말고 실제 사용자를 얻을 문제와 유통 경로를 먼저 찾아야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  }
+]
