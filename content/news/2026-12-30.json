@@ -1,0 +1,134 @@
+[
+  {
+    "id": "fa2b902f2413e3e7e1c9f2e538e38235d0c3312e",
+    "title": "왜 다들 AI로 똑같은 브라우저 게임을 만들까?",
+    "url": "https://news.hada.io/topic?id=39977&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-30T01:33:39.000Z",
+    "summary": [
+      "연말마다 AI로 만든 비슷한 브라우저 게임 게시물이 쏟아진 배경이 분석됐다.",
+      "공개 프롬프트 43개를 대조했더니 서로 다른 계정에서 10단어 이상 연속 일치한 사례는 한 쌍뿐이었다.",
+      "Astrocade가 밝힌 10월 3억 5천만 회 플레이만으로는 시장 규모를 판단하기 어렵다."
+    ],
+    "whyItMatters": "AI에 게임을 맡길 때는 장르 지시만 하지 말고 설계와 차별점을 프롬프트에 먼저 넣게 된다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "48fe7c8261a18af9471133529068ef78bf58d789",
+    "title": "Why is everyone making the same game?",
+    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-29T22:09:08.000Z",
+    "summary": [
+      "LLM 코딩 확산 뒤 소셜 피드에 브라우저 게임 게시물이 쏟아지는 현상을 짚었다.",
+      "남은 AI 구독 할당량을 쓰려는 심리와 three.js 시각 효과가 게임 제작을 부추겼다고 본다.",
+      "비슷한 게임이 반복되고, 플랫폼의 목표가 플레이어보다 개발자라는 분석을 내놓는다."
+    ],
+    "whyItMatters": "AI 코딩 할당량을 소진하려고 만드는 프로젝트가 늘면, 게임 아이디어보다 피드에서 눈에 띄는 시각 효과가 제작 방향을 좌우하게 된다.",
+    "tags": [
+      "AI/LLM",
+      "웹"
+    ]
+  },
+  {
+    "id": "e6c2de5bd1b236e6141681f327f642aeba2c7f88",
+    "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+    "url": "https://arxiv.org/abs/2612.41482",
+    "source": "arxiv",
+    "publishedAt": "2026-12-29T05:00:00.000Z",
+    "summary": [
+      "ReBound가 Mamba의 prefill에서 영향이 낮은 경계 표현을 잘라내는 학습 불필요 기법을 제안했다.",
+      "Mamba-1 2.8B에서 FLOP 10%를 줄여 정확도 68.0%를 기록했고, 기준보다 0.62점 낮았다.",
+      "prefill FLOP 14.8% 감소 시 지연시간은 1.15배, 처리량은 1.157배였지만 배치·길이에 따라 달라졌다."
+    ],
+    "whyItMatters": "Mamba prefill을 줄일 때 로컬 토큰 점수 대신 최종 readout을 반영하는 pruning을 우선 비교하게 된다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "c3805cf04ae2498997b95421412e79f89029c59e",
+    "title": "Show GN: Crowdians - AI와 내린 결정과 맥락은 따로 기록하고 다시 불러오는 도구",
+    "url": "https://news.hada.io/topic?id=39976&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-30T01:26:15.000Z",
+    "summary": [
+      "Crowdians가 AI와 논의한 결정과 맥락을 따로 기록하고 다시 불러오는 도구로 소개됐다.",
+      "코드는 Git에 남지만 질문, 버린 대안, 결정 이유는 대화창에 흩어지는 문제를 다룬다.",
+      "발췌문에는 기록 형식과 저장 방식, 실제 사용 방법이 없어 구체적인 동작은 확인되지 않는다."
+    ],
+    "whyItMatters": "AI와 만든 코드의 결정 이유를 잊는다면 대화 기록과 별도로 맥락을 남기는 도구를 써야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "81e160dd4034a024b8cf49fee870c01ffcbc5a89",
+    "title": "Ask HN: Best short but information dense books?",
+    "url": "https://news.ycombinator.com/item?id=51109767",
+    "source": "hackernews",
+    "publishedAt": "2026-12-29T20:50:58.000Z",
+    "summary": [
+      "Hacker News에서 짧지만 정보 밀도가 높은 책 추천을 묻는 글이 올라왔다.",
+      "예시로 150쪽 안에 단백질 생성과 세포 기계의 작동을 시각화한 『The Machinery of Life』를 들었다.",
+      "교과서처럼 길지 않으면서 ‘eurekas per second’가 높은 책을 찾는 취지이며, 추가 추천은 아직 없다."
+    ],
+    "whyItMatters": "짧은 시간에 새로운 분야의 핵심을 훑을 책을 찾는다면 이 추천 목록을 기술 학습 자료로 활용할 수 있다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "792fc088c9bd8c9f01dcbfae9b7c9fc30c5e8917",
+    "title": "Penelope Chess: Two Paths to Victory",
+    "url": "https://arxiv.org/abs/2612.41516",
+    "source": "arxiv",
+    "publishedAt": "2026-12-29T05:00:00.000Z",
+    "summary": [
+      "Penelope Chess의 규칙과 계산 실험 결과를 정리한 논문이 arXiv에 올라왔다.",
+      "퀸 위치를 바꾸고 퀸은 잡히지 않으며, 4,300국 중 80.33%가 Kissmate로 끝났다.",
+      "고정 깊이 alpha-beta 실험이라 게임 이론적 우열은 못 정했고, 최단 결판은 5플라이였다."
+    ],
+    "whyItMatters": "새 체스 변형을 만드는 중이라면 승리 조건과 엔진 실험을 설계할 때 비교할 기준이 하나 생겼다.",
+    "tags": [
+      "업계"
+    ]
+  },
+  {
+    "id": "f6ae9cb86bd2e710907ccfc5b808547de5c2d084",
+    "title": "피클과 ‘모두의 AI’: Fake it은 전략이 아닌 빚",
+    "url": "https://news.hada.io/topic?id=39975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-30T01:21:49.000Z",
+    "summary": [
+      "피클이 모형과 CG를 쓴 AI 안경 영상을 ‘라이브 데모’로 소개하고 예약금을 받았다.",
+      "2분기 배송을 지키지 못한 뒤, 영상에 모형과 CG를 썼다고 인정하고 예약금을 전액 환불했다.",
+      "첫 아이폰 시연은 순서를 미리 짰지만, 애플은 약속한 제품을 짧은 시간 안에 내놓았다는 차이가 있다."
+    ],
+    "whyItMatters": "AI 제품을 만드는 팀이라면 데모에서 구현되지 않은 기능을 숨기지 말고, 출시 약속과 검증 가능한 근거를 함께 관리해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "e14ef341ecf1ef67ccc28deb3c4fc7876b9dc539",
+    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "source": "hackernews",
+    "publishedAt": "2026-12-29T20:17:47.000Z",
+    "summary": [
+      "Linux IP/TCP 스택의 CVE-2026-157840, 원격 비인증 공격으로 커널 메모리가 손상될 수 있다.",
+      "IPv4와 IPv6를 함께 쓰는 서버가 취약하며, v3.6부터 v7.4까지 영향이 이어진다.",
+      "공격 경로는 세 가지이며, 기본 설정에서 가능한 한 경로의 구체적인 조건은 본문 발췌만으로 확인되지 않는다."
+    ],
+    "whyItMatters": "IPv4·IPv6 서버를 운영한다면 커널 버전과 패치 상태를 바로 확인해야 한다.",
+    "tags": [
+      "인프라",
+      "보안"
+    ]
+  }
+]
