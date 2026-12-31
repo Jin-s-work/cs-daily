@@ -1,0 +1,132 @@
+[
+  {
+    "id": "c2798a1ae703f7dd3cc0eec0b28460512e0354fe",
+    "title": "NIST, 384비트 미만 타원곡선 암호 사용 중단 권고",
+    "url": "https://news.hada.io/topic?id=40047&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-31T01:32:28.000Z",
+    "summary": [
+      "NIST가 P-256과 Ed25519를 포함한 384비트 미만 타원곡선 암호의 교체를 권고했다.",
+      "2028년부터 해당 곡선을 금지하고, 2029년부터 RSA와 P-384 이상도 비권장으로 분류한다.",
+      "기존 보호 정보의 서명 검증과 키 재계산은 예외이며, 2033년부터 양자 공격에 취약한 공개키 알고리듬을 원칙적으로 금지한다."
+    ],
+    "whyItMatters": "P-256이나 Ed25519를 쓰는 시스템은 2028년 전에 키 교체 계획과 검증 예외 처리를 반영해야 한다.",
+    "tags": [
+      "보안"
+    ]
+  },
+  {
+    "id": "b3d738b4e099d68b91acb118481a53bbbd361597",
+    "title": "NIST – Cryptographic Algorithm Transitions",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "source": "hackernews",
+    "publishedAt": "2026-12-30T22:47:32.000Z",
+    "summary": [
+      "NIST가 암호 알고리즘별 승인 상태와 사용 종료 시점을 정리한 페이지를 갱신했다.",
+      "알고리즘과 키 길이 등 용도별 매개변수, 승인 종료 날짜를 함께 확인할 수 있다.",
+      "발췌에는 2026년 12월 30일 최종 갱신일만 보이며 세부 목록은 확인되지 않는다."
+    ],
+    "whyItMatters": "암호를 직접 고르는 코드라면 알고리즘과 키 길이의 폐기 일정을 확인해 교체 계획을 세워야 한다.",
+    "tags": [
+      "보안"
+    ]
+  },
+  {
+    "id": "bc813d5f7a8ce83f6049693541638fadf97dc300",
+    "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+    "url": "https://arxiv.org/abs/2612.45468",
+    "source": "arxiv",
+    "publishedAt": "2026-12-30T05:00:00.000Z",
+    "summary": [
+      "다기준 의사결정에서 방법을 미리 정하지 않고 응답으로 함께 추론하는 기법이 제안됐다.",
+      "시뮬레이션 의사결자로 학습한 신경망이 답변 한 번에 6개 방법의 확률과 매개변수 분포를 계산한다.",
+      "질문 10개 뒤 실제 방법이 최빈일 확률은 56%, 25개 뒤에는 80%이며 응답 정보에 제한된다."
+    ],
+    "whyItMatters": "다기준 선호 입력 시스템을 만든다면 방법을 하나로 고정하지 않고 응답 수에 따른 불확실성까지 계산하게 된다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "9ee610f4a91297e9bcaa3c42631a05587e1db10b",
+    "title": "GitHub SSH 키를 Ed25519에서 RSA-4096으로 교체하기",
+    "url": "https://news.hada.io/topic?id=40046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-31T01:01:49.000Z",
+    "summary": [
+      "GitHub SSH 키를 Ed25519에서 RSA-4096으로 교체한 사례가 정리됐다.",
+      "양자내성 SSH 키를 만들 수 없으면 P-384를 먼저 쓰고, 미지원 도구에서는 RSA-4096을 선택한다.",
+      "1Password가 P-384 키를 가져오지 못해 RSA-4096을 골랐고, 기존 키는 나중에 제거했다."
+    ],
+    "whyItMatters": "P-384를 쓸 수 없는 환경이라면 RSA-4096으로 GitHub 키를 바꿀 때 이 순서를 그대로 적용하면 된다.",
+    "tags": [
+      "보안"
+    ]
+  },
+  {
+    "id": "0b0c51291f08ce03f03c86faf49bd3b29458c196",
+    "title": "RSS is the best social media network/platform/protocol, here's why",
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "source": "hackernews",
+    "publishedAt": "2026-12-30T20:12:23.000Z",
+    "summary": [
+      "한 블로그 글이 거대 소셜 네트워크보다 RSS가 개인에게 더 낫다고 주장한다.",
+      "인터넷과 소셜 미디어가 연결을 넓혔지만 통제와 학대, 사기를 낳았다고 말한다.",
+      "다만 발췌문에는 RSS가 어떤 방식으로 이 문제를 피하는지는 구체적으로 나오지 않는다."
+    ],
+    "whyItMatters": "플랫폼 알고리즘에 피드를 맡기고 있다면 RSS 구독으로 읽는 흐름을 직접 관리하게 된다.",
+    "tags": [
+      "웹"
+    ]
+  },
+  {
+    "id": "6a3fab2c66f2e402398da0b1160519634c686405",
+    "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+    "url": "https://arxiv.org/abs/2612.45484",
+    "source": "arxiv",
+    "publishedAt": "2026-12-30T05:00:00.000Z",
+    "summary": [
+      "AWS Support의 실제 트래픽으로 대규모 멀티 에이전트 라우팅 방식을 검증한 연구가 나왔다.",
+      "학습 없이 의미 검색·cross-encoder 재순위화·LLM 선택을 이어 붙여 1.2K+ 에이전트를 처리했다.",
+      "Haiku 4.5가 Opus 4.8 수준에 비용 10%로 도달했지만, 공개 벤치마크에서는 미세조정 모델과 비슷했다."
+    ],
+    "whyItMatters": "에이전트가 수천 개로 늘어나는 시스템이라면 프롬프트에 전부 나열하지 말고 이 3단계 라우팅 구조를 기본 후보로 삼게 된다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "9122f9800e42dcd3249536db655e7c2002f8f778",
+    "title": "Show GN: Foxl - 내 컴퓨터에서 도는 개인용 AI 에이전트",
+    "url": "https://news.hada.io/topic?id=40044&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2026-12-31T00:49:17.000Z",
+    "summary": [
+      "Foxl은 로그인한 Chrome과 로컬 앱을 조작하는 개인용 AI 에이전트다.",
+      "파일과 터미널, 다른 앱을 다루고 예약 작업과 스마트폰 명령도 처리한다.",
+      "회의 녹음은 받아쓰기와 요약을 하고, 로컬 받아쓰기는 인텔 맥을 제외한 환경에서 된다."
+    ],
+    "whyItMatters": "Chrome의 로그인 상태와 파일·터미널 권한을 맡길 수 있다면, 반복적인 웹 작업을 내 컴퓨터에서 자동화할 수 있다.",
+    "tags": [
+      "AI/LLM",
+      "웹"
+    ]
+  },
+  {
+    "id": "df0751f970661779eee4b8b509972dc560027611",
+    "title": "Down the USB-C rabbit hole",
+    "url": "https://chuck.is/usb-c/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-30T17:21:28.000Z",
+    "summary": [
+      "USB-C 규격을 지키지 않은 제품은 같은 커넥터라도 케이블에 따라 작동이 갈린다.",
+      "Ethernet switch에는 CC 저항 5.1kΩ 2개가 빠져 USB-C to C에서 전원을 못 받았다.",
+      "USB-A to C 케이블에서는 5V가 들어갔지만, 글은 대체품 설명에서 끝난다."
+    ],
+    "whyItMatters": "USB-C 주변기기를 살 때 케이블만 탓하지 말고 CC 저항과 USB 규격 준수 여부를 먼저 확인하게 된다.",
+    "tags": [
+      "인프라"
+    ]
+  }
+]
