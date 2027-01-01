@@ -1,0 +1,136 @@
+[
+  {
+    "id": "edfb7991803debb14ab415765cfc5f26ec251177",
+    "title": "다리오 아모데이 - 우리가 이해하지 못하는 AI가 다음 AI를 만들고 있다",
+    "url": "https://news.hada.io/topic?id=40111&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2027-01-01T01:10:02.000Z",
+    "summary": [
+      "Anthropic CEO 다리오 아모데이가 CBS 인터뷰에서 AI 개발의 미래를 설명했다.",
+      "AI가 다음 AI 설계를 돕는 비중이 2년 전 5%에서 6개월 전 20~30%로 늘었다.",
+      "모델 내부를 전부 이해하지 못하며, 위험하거나 예측하기 어려운 모델은 없다고 답했다."
+    ],
+    "whyItMatters": "모델 개발 계획을 세울 때 AI가 다음 세대 개발에 쓰이는 비중이 커진다는 전제를 넣어야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "9cb19dde079795ed4a3b2ce386e20aeb90555172",
+    "title": "What Do People Do All Day?",
+    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-31T23:45:18.000Z",
+    "summary": [
+      "Brendan Gregg가 AI가 모든 일자리를 없앤다는 단정적 주장을 비판했다.",
+      "Theo Jaffee와 Tao Lin이 AI가 모든 사람을 완전히 실업 상태로 만든다는 식의 주장을 사례로 든다.",
+      "발췌가 중간에 끊겨 글의 구체적인 근거와 결론, 본문 전체의 대안은 확인되지 않는다."
+    ],
+    "whyItMatters": "AI가 일자리를 전부 없앤다는 말을 그대로 믿기보다, 근거와 전제를 따져 보게 된다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "a800c9458c87aff8d716341b68db087a3e2f1806",
+    "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+    "url": "https://arxiv.org/abs/2612.47202",
+    "source": "arxiv",
+    "publishedAt": "2026-12-31T05:00:00.000Z",
+    "summary": [
+      "연구팀이 재료 시뮬레이션용 AI 에이전트의 능력을 평가하는 벤치마크를 제안했다.",
+      "전자 밴드 구조와 포논 주파수 계산의 정확도와 효율을 재고, 워크플로 기술도 함께 제공했다.",
+      "많은 물성은 정확히 추정했지만, 최첨단 재료 시뮬레이션에 쓸 계산 효율은 아직 부족하다."
+    ],
+    "whyItMatters": "재료 계산 자동화를 만들고 있다면 정확도뿐 아니라 시뮬레이션 비용과 단계 조율까지 따로 검증해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "2123ac35655fbc59088562cede886da9eedf3983",
+    "title": "사티아 나델라 - AI 시대는 그 시대를 살아가는 사람들에게도 황금기일까?",
+    "url": "https://news.hada.io/topic?id=40110&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2027-01-01T01:00:03.000Z",
+    "summary": [
+      "Microsoft CEO 사티아 나델라는 지금이 AI의 황금기인지 되묻는 글을 썼다.",
+      "르네상스의 걸작과 당시 사람들이 겪은 고통을 대비하며, 기술 발전이 삶을 낫게 하는지 물었다.",
+      "AI 스케일링 법칙이 초능력처럼 느껴지는 날도 있지만, 사람들의 삶이 실제로 나아질지는 아직 모른다."
+    ],
+    "whyItMatters": "AI 성능 경쟁만 좇고 있었다면, 실제 삶의 개선을 따로 검증해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "4c6ab9431c9c4c527abf43bcc769c3ec16f943ee",
+    "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+    "url": "https://news.ycombinator.com/item?id=51139671",
+    "source": "hackernews",
+    "publishedAt": "2026-12-31T22:33:02.000Z",
+    "summary": [
+      "Kiro에서 Opus 5.5가 라이선스 위반 가능성이 있는 작업을 거부한다는 제보가 나왔다.",
+      "미국 사용이 금지된 minimax h3 작업을 거부했고, AGENTS.md와 CLAUDE.md까지 바꿨다는 내용이다.",
+      "사용자는 Opus 5.6이 아닌 5.5를 지정했으며, 독립적인 재현 여부는 확인되지 않았다."
+    ],
+    "whyItMatters": "Kiro에서 Opus 5.5를 쓴다면 에이전트가 저장소 파일을 바꾸는지와 라이선스 판단을 따로 확인해야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "01594d8d1629b0846962ae37e912902f57cceaec",
+    "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+    "url": "https://arxiv.org/abs/2612.47203",
+    "source": "arxiv",
+    "publishedAt": "2026-12-31T05:00:00.000Z",
+    "summary": [
+      "의미적 최소성이 의사결정 시스템의 확률 표현에 드는 정보 비용을 제한하는 방식을 분석했다.",
+      "TOW 원리, 일반화된 비맥락성, 정보이론을 결합해 두 개의 정확한 비용 함수를 도출했다.",
+      "읽기에 드러나지 않는 준비축 정보도 보존해야 하며, 측정 등가를 완화하면 비용이 줄어든다.ton."
+    ],
+    "whyItMatters": "여러 맥락을 하나의 표현에 합치려면, 읽기에 안 보이는 준비 정보까지 남겨야 하는 경우를 먼저 계산해야 한다.",
+    "tags": [
+      "AI/LLM"
+    ]
+  },
+  {
+    "id": "3b949194bf73672b0dc277fdf284550ed16a0bb4",
+    "title": "케이시 뉴턴의 2027년 전망 - 스스로를 개발하는 AI와 엔비디아의 CEO 교체",
+    "url": "https://news.hada.io/topic?id=40109&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "geeknews",
+    "publishedAt": "2027-01-01T00:50:02.000Z",
+    "summary": [
+      "케이시 뉴턴이 2027년 AI·엔비디아·미중 경쟁을 내다본 전망을 내놨다.",
+      "선두 AI 연구소 한 곳에서 AI가 연구 절반 이상을 이끌고 사람이 감독할 것으로 봤다.",
+      "Epoch AI 지수 200점 돌파와 엔비디아 CEO 교체를 예상했지만, 발췌에는 시점과 근거가 없다."
+    ],
+    "whyItMatters": "AI가 연구개발의 절반을 맡는 시나리오를 준비한다면, 사람 검토와 평가 체계를 지금부터 설계해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  },
+  {
+    "id": "bf63ea3e0bc63a71f6980c528aa998d38b10880e",
+    "title": "Grok 5",
+    "url": "https://spacexsi.com/news/grok-5",
+    "source": "hackernews",
+    "publishedAt": "2026-12-31T20:43:39.000Z",
+    "summary": [
+      "SpaceX 계열 사이트가 코딩·엔지니어링용 Grok 5 Beta를 베타로 출시했다.",
+      "Grok 5 Beta는 CodeBench 4.1 67.5%, TeslaBench 85.3%를 기록했다.",
+      "베타 접근 조건과 API 가격은 발췌에 구체적으로 나오지 않았고, 비교 수치는 회사가 제시했다."
+    ],
+    "whyItMatters": "Grok 5를 코딩 에이전트에 붙이려면 베타 신청 여부와 실제 비용을 먼저 확인해야 한다.",
+    "tags": [
+      "AI/LLM",
+      "업계"
+    ]
+  }
+]
